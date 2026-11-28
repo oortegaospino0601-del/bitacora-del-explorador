@@ -1,0 +1,59 @@
+{
+ "slug": "jpn",
+ "title": "JPN",
+ "song": "JPN",
+ "artists": "Álvaro Díaz, Nina",
+ "sentences": [
+  {
+   "text": "Compró boletos para huir con ella. El problema: ella está a punto de casarse.",
+   "speed": 1.08
+  },
+  {
+   "text": "Intentó olvidarla, de verdad. Pero cada noche volvía al mismo chat sin respuesta.",
+   "speed": 1.07
+  },
+  {
+   "text": "Hasta que la invitación de boda le iluminó la pantalla.",
+   "speed": 1.07
+  },
+  {
+   "text": "Y en vez de rendirse, compró un boleto a Japón para él… y otro para ella, por si cambiaba de opinión.",
+   "speed": 1.07
+  },
+  {
+   "text": "Porque lo suyo empezó pequeñito, casi sin darse cuenta, y terminó siendo un incendio.",
+   "speed": 1.07
+  },
+  {
+   "text": "Por ella cambió. Todavía guarda las fotos viejas, como prueba de que fue real.",
+   "speed": 1.07
+  },
+  {
+   "text": "Y soñaba en grande, demasiado: llegar por ella en un carro de lujo, un anillo sacado del espacio, y escapar a ver los cerezos.",
+   "speed": 1.07
+  },
+  {
+   "text": "Pero la videollamada se corta, y entiende algo que duele: llegó tarde a todo, como siempre.",
+   "speed": 1.07
+  },
+  {
+   "text": "Ahora la ve desde lejos, en un live, rodeada de corazones que no son para él.",
+   "tts": "Ahora la ve desde lejos, en un laiv, rodeada de corazones que no son para él.",
+   "speed": 1.07
+  },
+  {
+   "text": "Él también está con alguien más. Ella lo abraza… y él no siente nada.",
+   "speed": 1.07
+  },
+  {
+   "text": "Su súplica nunca tuvo respuesta. Pero el otro boleto sigue guardado, por si acaso.",
+   "speed": 1.07
+  },
+  {
+   "text": "Entra a mi LIVE, aquí abajo a la izquierda, y comenta qué canción quieres que cuente después.",
+   "tts": "Entra a mi laiv, aquí abajo a la izquierda, y comenta qué canción quieres que cuente después.",
+   "speed": 1.07
+  }
+ ],
+ "tail": 1.0
+}
