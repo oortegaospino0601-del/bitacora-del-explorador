@@ -147,6 +147,13 @@
   td .muted{color:var(--tinta-3);font-size:13px}
   .tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:3px;background:#EEF1FA;color:var(--cim-azul);white-space:nowrap}
   .tag.humeda{background:#E3F4FB;color:#05628A}
+  .sync{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 20px;border-bottom:1px solid var(--linea);font-size:14px;color:var(--tinta-2);background:#FBFCFE}
+  .sync .led{width:9px;height:9px;border-radius:50%;background:var(--tinta-3);flex:none}
+  .sync.ok .led{background:var(--ok)}
+  .sync.warn .led{background:#C98A00}
+  .sync.local .led{background:var(--error)}
+  .sync button{margin-left:auto}
+  .tag.pend{background:#FFF1D6;color:#8A5300}
   .del{border:0;background:none;color:var(--tinta-3);cursor:pointer;font-size:18px}
   .del:hover{color:var(--error)}
   .empty{padding:40px 20px;text-align:center;color:var(--tinta-3)}
@@ -338,6 +345,8 @@
           </div>
           <button class="btn btn-primary btn-sm" id="excel" type="button">Descargar Excel</button>
         </div>
+        <div class="sync" id="sync"><span class="led"></span><span id="sync-msg">Cargando…</span>
+          <button class="btn btn-ghost btn-sm" id="refrescar" type="button">Actualizar</button></div>
         <div class="table-wrap">
           <table>
             <thead><tr>
@@ -384,10 +393,54 @@ const STORE = "cim-bitacora-v1";
 const $ = s => document.querySelector(s);
 const otros = Object.fromEntries(ROLES.map(r => [r.key, []]));   // nombres escritos en "Otros"
 
-/* ---------- almacenamiento local ---------- */
-function load(){ try{ return JSON.parse(localStorage.getItem(STORE)) || []; }catch(e){ return []; } }
-function save(list){ try{ localStorage.setItem(STORE, JSON.stringify(list)); return true; }catch(e){ return false; } }
-let records = load();
+/* ---------- almacenamiento ----------
+   Con CONFIG.endpoint: la Hoja de Google es la base central; este equipo guarda una copia
+   y una cola de "pendientes" que se reenvían solos cuando vuelve la conexión.
+   Sin endpoint: todo queda solo en este navegador. */
+const store = {
+  get(k, def){ try{ const v = JSON.parse(localStorage.getItem(STORE + ":" + k)); return v ?? def; }catch(e){ return def; } },
+  set(k, v){ try{ localStorage.setItem(STORE + ":" + k, JSON.stringify(v)); return true; }catch(e){ return false; } },
+};
+// migración desde la primera versión (todo en una sola clave)
+try{ const old = JSON.parse(localStorage.getItem(STORE)); if(Array.isArray(old) && old.length){ store.set(CONFIG.endpoint ? "pendientes" : "registros", [...old, ...store.get(CONFIG.endpoint ? "pendientes" : "registros", [])]); localStorage.removeItem(STORE); } }catch(e){}
+let server = store.get("registros", []);     // copia de lo que hay en la hoja (o todo, en modo local)
+let pending = store.get("pendientes", []);   // registros guardados aquí que aún no llegan a la hoja
+let lastSync = store.get("sincronizado", null);
+let records = [];
+function merge(){ const ids = new Set(server.map(r => r.id)); pending = pending.filter(r => !ids.has(r.id)); records = [...pending.map(r => ({...r, _pend:true})), ...server]; }
+merge();
+
+async function api(body){
+  const opts = body ? {method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"}, body:JSON.stringify(body)} : {};
+  const url = body ? CONFIG.endpoint : CONFIG.endpoint + (CONFIG.endpoint.includes("?") ? "&" : "?") + "accion=listar&t=" + Date.now();
+  const res = await fetch(url, opts);
+  const data = await res.json();
+  if(!data.ok) throw Object.assign(new Error(data.error || "error"), {code:data.error});
+  return data;
+}
+let syncing = false, syncError = false;
+async function sync(){
+  if(!CONFIG.endpoint || syncing) return;
+  syncing = true; setStatus();
+  try{
+    for(const r of [...pending]){ await api({accion:"agregar", registro:r}); }   // enviar pendientes
+    const data = await api();
+    server = data.registros; store.set("registros", server);
+    pending = []; store.set("pendientes", pending);
+    lastSync = new Date().toISOString(); store.set("sincronizado", lastSync);
+    syncError = false;
+  }catch(err){ syncError = true; }
+  syncing = false; merge(); render();
+}
+function setStatus(){
+  const el = $("#sync"), msg = $("#sync-msg");
+  const hora = lastSync ? new Date(lastSync).toLocaleString("es-CO", {day:"2-digit", month:"2-digit", hour:"2-digit", minute:"2-digit"}) : null;
+  el.className = "sync";
+  if(!CONFIG.endpoint){ el.classList.add("local"); msg.innerHTML = "<b>Modo local:</b> los registros solo se guardan en este equipo. Conecta la hoja central (ver <code>apps-script.gs</code>)."; $("#refrescar").hidden = true; return; }
+  if(syncing){ msg.textContent = "Sincronizando con la hoja central…"; return; }
+  if(syncError || pending.length){ el.classList.add("warn"); msg.textContent = (pending.length ? `${pending.length} registro(s) guardado(s) en este equipo, pendientes de envío. ` : "") + "Sin conexión con la hoja central; se reintentará automáticamente." + (hora ? ` Última actualización: ${hora}` : ""); return; }
+  el.classList.add("ok"); msg.textContent = `Hoja central conectada · ${server.length} registros guardados · actualizado ${hora}`;
+}
 
 /* ---------- campos de personal ---------- */
 const rolesEl = $("#roles");
@@ -502,20 +555,22 @@ form.addEventListener("submit", async e => {
     personal: Object.fromEntries(ROLES.map(r => [r.key, selected(r.key)])),
     interventor: d.get("interventor").trim(), obs: d.get("obs").trim(),
   };
-  const btn = $("#enviar"); btn.disabled = true;
-  let remote = "";
+  const btn = $("#enviar"); btn.disabled = true; btn.textContent = "Guardando…";
+  let msg;
   if(CONFIG.endpoint){
+    pending.unshift(rec); store.set("pendientes", pending);        // primero queda a salvo en el equipo
     try{
-      await fetch(CONFIG.endpoint, {method:"POST", mode:"no-cors", headers:{"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify(toRow(rec))});
-      remote = " y enviado a la hoja central";
-    }catch(err){ remote = " (sin conexión: quedó solo en este equipo)"; }
+      await api({accion:"agregar", registro:rec});
+      pending = pending.filter(r => r.id !== rec.id); store.set("pendientes", pending);
+      server.unshift(rec); store.set("registros", server);
+      msg = "Registro guardado en la hoja central.";
+    }catch(err){ syncError = true; msg = "Sin conexión: quedó guardado en este equipo y se enviará solo."; }
+  } else {
+    server.unshift(rec);
+    msg = store.set("registros", server) ? "Registro guardado en este equipo." : "No se pudo guardar en este navegador.";
   }
-  records.unshift(rec);
-  const stored = save(records);
-  btn.disabled = false;
-  resetForm(true);
-  render();
-  toast(stored ? `Registro guardado${remote}.` : "Guardado solo mientras la página esté abierta.");
+  btn.disabled = false; btn.textContent = "Guardar registro";
+  merge(); resetForm(true); render(); toast(msg);
 });
 function resetForm(keepShift){
   const keep = keepShift ? {fecha:$("#fecha").value, inicio:$("#inicio").value, fin:$("#fin").value,
@@ -546,12 +601,12 @@ function filtered(){
   const m = $("#mes").value, q = $("#buscar").value.trim().toLowerCase();
   return records.filter(r => (!m || r.fecha.startsWith(m)) &&
     (!q || [r.area, r.actividad, r.interventor, r.obs, ...ROLES.flatMap(x => r.personal[x.key])].join(" ").toLowerCase().includes(q)))
-    .sort((a,b) => b.fecha.localeCompare(a.fecha) || b.creado.localeCompare(a.creado));
+    .sort((a,b) => b.fecha.localeCompare(a.fecha) || String(b.creado).localeCompare(String(a.creado)));
 }
 function render(){
   const list = filtered();
   $("#tbody").innerHTML = list.map(r => `<tr>
-      <td style="white-space:nowrap">${fmtDate(r.fecha)}</td>
+      <td style="white-space:nowrap">${fmtDate(r.fecha)}${r._pend ? `<div><span class="tag pend">Pendiente de envío</span></div>` : ""}</td>
       <td><span class="tag ${r.linea === "Línea Húmeda" ? "humeda" : ""}">${esc(r.linea)}</span><div>${esc(r.area)}</div></td>
       <td style="min-width:240px">${esc(r.actividad)}
         <div class="muted">${esc(ROLES.flatMap(x => r.personal[x.key]).join(" · "))}</div>${r.obs ? `<div class="muted"><b>Obs:</b> ${esc(r.obs)}</div>` : ""}</td>
@@ -567,11 +622,24 @@ function render(){
   $("#st-hoy").textContent = hoy.length;
   $("#st-pers").textContent = new Set(hoy.flatMap(r => ROLES.flatMap(x => r.personal[x.key]))).size;
   $("#st-total").textContent = records.length;
+  setStatus();
 }
 $("#tbody").addEventListener("click", e => {
   const b = e.target.closest(".del"); if(!b) return;
-  if(!confirm("¿Eliminar este registro?")) return;
-  records = records.filter(r => r.id !== b.dataset.id); save(records); render();
+  const id = b.dataset.id;
+  if(pending.some(r => r.id === id)){
+    if(!confirm("Este registro aún no se ha enviado. ¿Eliminarlo?")) return;
+    pending = pending.filter(r => r.id !== id); store.set("pendientes", pending); merge(); render(); return;
+  }
+  if(!CONFIG.endpoint){
+    if(!confirm("¿Eliminar este registro?")) return;
+    server = server.filter(r => r.id !== id); store.set("registros", server); merge(); render(); return;
+  }
+  const clave = prompt("Para eliminar un registro de la hoja central escribe la clave de administrador:");
+  if(!clave) return;
+  api({accion:"eliminar", id, clave})
+    .then(() => { server = server.filter(r => r.id !== id); store.set("registros", server); merge(); render(); toast("Registro eliminado."); })
+    .catch(err => toast(err.code === "clave" ? "Clave incorrecta." : "No se pudo eliminar: sin conexión."));
 });
 $("#mes").addEventListener("input", render);
 $("#buscar").addEventListener("input", render);
@@ -611,8 +679,15 @@ function toast(msg){ $("#toast-msg").textContent = msg; $("#toast").classList.ad
 /* ---------- inicio ---------- */
 $("#fecha").value = today();
 $("#mes").value = today().slice(0,7);
-if(CONFIG.endpoint) $("#save-note").textContent = "El registro se envía a la hoja central y queda copia en este equipo.";
+$("#save-note").textContent = CONFIG.endpoint
+  ? "Cada registro se guarda en la hoja central. Si no hay señal, queda en el equipo y se envía solo."
+  : "Modo local: el registro queda guardado en este equipo.";
+$("#refrescar").addEventListener("click", sync);
+window.addEventListener("online", sync);
+document.addEventListener("visibilitychange", () => { if(!document.hidden) sync(); });
+setInterval(() => { if(!document.hidden) sync(); }, 60000);
 render();
+sync();
 </script>
 </body>
 </html>
