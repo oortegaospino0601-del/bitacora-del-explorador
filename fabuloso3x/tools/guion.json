@@ -1,0 +1,152 @@
+{
+ "voices": {
+  "mayo": {
+   "voice": "es-CO-SalomeNeural",
+   "rate": "+12%",
+   "pitch": "+0Hz"
+  },
+  "yoli": {
+   "voice": "es-CO-SalomeNeural",
+   "rate": "+8%",
+   "pitch": "-20Hz"
+  },
+  "miguel": {
+   "voice": "es-CO-GonzaloNeural",
+   "rate": "+5%",
+   "pitch": "-2Hz"
+  }
+ },
+ "subs": {
+  "3X": "tres equis",
+  "24": "veinticuatro"
+ },
+ "lines": [
+  {
+   "id": "e1_mayo",
+   "scene": 1,
+   "speaker": "mayo",
+   "text": "¡Listo! Trapeé con el Fabuloso 3X nuevo y esto quedó oliendo a gloria.",
+   "key": [
+    "gloria"
+   ]
+  },
+  {
+   "id": "e2_yoli_a",
+   "scene": 2,
+   "speaker": "yoli",
+   "text": "¡Upeee!",
+   "tts": "¡Upeeee!",
+   "key": [
+    "Upeee"
+   ]
+  },
+  {
+   "id": "e2_yoli_b",
+   "scene": 2,
+   "speaker": "yoli",
+   "text": "Mija, vengo de pasadita, ni me siento.",
+   "key": [
+    "pasadita"
+   ]
+  },
+  {
+   "id": "e2_yoli_c",
+   "scene": 2,
+   "speaker": "yoli",
+   "text": "Ay, ¿y esa vaina tan rica qué es?",
+   "key": [
+    "rica"
+   ]
+  },
+  {
+   "id": "e3_yoli",
+   "scene": 3,
+   "speaker": "yoli",
+   "text": "Bueno, almuerzo y me voy, ¿oíste?",
+   "key": [
+    "me",
+    "voy"
+   ]
+  },
+  {
+   "id": "e3_miguel",
+   "scene": 3,
+   "speaker": "miguel",
+   "text": "No se va.",
+   "key": [
+    "No",
+    "se",
+    "va"
+   ]
+  },
+  {
+   "id": "e4_yoli",
+   "scene": 4,
+   "speaker": "yoli",
+   "text": "Ombe, ¿y aquí el olor no se acaba?",
+   "key": [
+    "olor"
+   ]
+  },
+  {
+   "id": "e4_mayo",
+   "scene": 4,
+   "speaker": "mayo",
+   "text": "Yo trapeé UNA vez, Yoli. A las ocho de la mañana.",
+   "key": [
+    "UNA",
+    "vez"
+   ]
+  },
+  {
+   "id": "e5_yoli",
+   "scene": 5,
+   "speaker": "yoli",
+   "text": "Mija, ¿yo duermo en la hamaca o en la cama?",
+   "key": [
+    "hamaca",
+    "cama"
+   ]
+  },
+  {
+   "id": "e6_yoli",
+   "scene": 6,
+   "speaker": "yoli",
+   "text": "¡Eche! ¿Y todavía huele rico?",
+   "key": [
+    "todavía"
+   ]
+  },
+  {
+   "id": "e6_mayo",
+   "scene": 6,
+   "speaker": "mayo",
+   "text": "Claro, es el nuevo Fabuloso 3X: 3X activos de fragancia intensa y aroma hasta por 24 horas.",
+   "key": [
+    "3X",
+    "24",
+    "horas"
+   ],
+   "rate": "+4%"
+  },
+  {
+   "id": "e7_mayo",
+   "scene": 7,
+   "speaker": "mayo",
+   "text": "Ya van casi 24 horas, Yoli. Ya no tienes excusa.",
+   "key": [
+    "excusa"
+   ]
+  },
+  {
+   "id": "e7_yoli",
+   "scene": 7,
+   "speaker": "yoli",
+   "text": "Entonces trapea otra vez, mija.",
+   "key": [
+    "otra",
+    "vez"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+node_modules/
+work/
+out/
+public/mezcla.wav
+voces_tts/*.mp3
