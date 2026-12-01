@@ -1,0 +1,25 @@
+{
+  "slug": "la-ultima-vez",
+  "title": "La Última Vez",
+  "song": "La Última Vez",
+  "artists": "Anuel AA y Bad Bunny",
+  "speed": 1.02,
+  "sentences": [
+    {"text": "Nadie te avisa cuál abrazo es el último. Él lo supo tarde."},
+    {"text": "Esa noche llovía: una película a medias y ella dormida en su hombro."},
+    {"text": "Ninguno sabía que era la última vez que estarían así."},
+    {"text": "Pero el celular de ella vibró. Era una amiga suya."},
+    {"text": "Mensaje tras mensaje hablándole mal de él, hasta que la duda ganó."},
+    {"text": "La discusión estalló, y cada palabra pesó más que la anterior."},
+    {"text": "Ella cerró la puerta. Y él no sabía que era la despedida."},
+    {"text": "Ahora sale, va a fiestas, sonríe y saluda como si nada."},
+    {"text": "Hasta abre un live y dice que está mejor que nunca.", "tts": "Hasta abre un laiv y dice que está mejor que nunca."},
+    {"text": "Pero por dentro hay una tormenta, y esa sonrisa es una máscara que se rompe."},
+    {"text": "De noche mira fotos viejas, escribe, borra… y el chat queda en visto."},
+    {"text": "La llama, la llamada se corta, y algo en él se apaga."},
+    {"text": "Quizá esa puerta vuelva a abrirse. Por ahora, solo espera."},
+    {"text": "Entra a mi LIVE, aquí abajo a la izquierda, y comenta qué canción quieres que cuente después.", "tts": "Entra a mi laiv, aquí abajo a la izquierda, y comenta qué canción quieres que cuente después."}
+  ],
+  "tail": 1.5,
+  "gap": 0.42
+}

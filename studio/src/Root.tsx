@@ -7,6 +7,9 @@ import {ShortChat} from './styles/chat/ShortChat';
 import {ShortCrt} from './styles/crt/ShortCrt';
 import {ShortComic} from './styles/comic/ShortComic';
 import {Props} from './types';
+import {HistoriaLuciernagas} from './styles/luciernagas/HistoriaLuciernagas';
+import {HistoriaBokete} from './styles/bokete/HistoriaBokete';
+import {HistoriaUltimaVez} from './styles/ultimavez/HistoriaUltimaVez';
 
 const FPS = 30;
 
@@ -94,6 +97,42 @@ export const Root: React.FC = () => (
     durationInFrames={150}
     defaultProps={defaultProps}
     calculateMetadata={({props}) => ({
+      durationInFrames: Math.max(30, Math.ceil(props.totalSeconds * FPS)),
+    })}
+  />
+  <Composition
+    id="Historia-luciernagas"
+    component={HistoriaLuciernagas as any}
+    width={1080}
+    height={1920}
+    fps={FPS}
+    durationInFrames={150}
+    defaultProps={{spec: {slug: 'luciernagas', title: 'Luciérnagas', song: 'Luciérnagas', artists: 'Milo J y Silvio Rodríguez', sentences: []}, timings: [], totalSeconds: 5, audioFile: 'luciernagas-voz.wav'} as any}
+    calculateMetadata={({props}: any) => ({
+      durationInFrames: Math.max(30, Math.ceil(props.totalSeconds * FPS)),
+    })}
+  />
+    <Composition
+    id="Historia-bokete"
+    component={HistoriaBokete as any}
+    width={1080}
+    height={1920}
+    fps={FPS}
+    durationInFrames={150}
+    defaultProps={{spec: {slug: 'bokete', title: 'BOKeTE', song: 'BOKeTE', artists: 'Bad Bunny', sentences: []}, timings: [], totalSeconds: 5, audioFile: 'bokete-voz.wav'} as any}
+    calculateMetadata={({props}: any) => ({
+      durationInFrames: Math.max(30, Math.ceil(props.totalSeconds * FPS)),
+    })}
+  />
+    <Composition
+    id="Historia-ultima-vez"
+    component={HistoriaUltimaVez as any}
+    width={1080}
+    height={1920}
+    fps={FPS}
+    durationInFrames={150}
+    defaultProps={{spec: {slug: 'la-ultima-vez', title: 'La Última Vez', song: 'La Última Vez', artists: 'Anuel AA y Bad Bunny', sentences: []}, timings: [], totalSeconds: 5, audioFile: 'la-ultima-vez-voz.wav'} as any}
+    calculateMetadata={({props}: any) => ({
       durationInFrames: Math.max(30, Math.ceil(props.totalSeconds * FPS)),
     })}
   />
