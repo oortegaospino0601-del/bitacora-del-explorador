@@ -1,0 +1,111 @@
+{
+  "slug": "penas-de-antano",
+  "title": "Penas de Antaño — la historia",
+  "composition": "Short-penas",
+  "song": "Penas de Antaño",
+  "artists": "Bizarrap & Milo J",
+  "bed": false,
+  "lead": 0.0,
+  "gap": 0.22,
+  "outroSeconds": 1.0,
+  "maxSeconds": 59,
+  "sentences": [
+    {
+      "text": "Hay heridas que no sangran, pero no te dejan dormir. Y él solo conoce una cura.",
+      "scene": {
+        "type": "hook"
+      }
+    },
+    {
+      "text": "Cada noche abre la misma libreta, porque escribir le quita las ganas de llorar.",
+      "scene": {
+        "type": "room",
+        "transition": "page"
+      }
+    },
+    {
+      "text": "Ella está lejos, al otro lado del mar, y la llamada siempre se corta.",
+      "scene": {
+        "type": "call",
+        "transition": "ink"
+      }
+    },
+    {
+      "text": "Cuando él apaga la luz, a ella le está saliendo el sol.",
+      "scene": {
+        "type": "zones",
+        "transition": "slide"
+      }
+    },
+    {
+      "text": "Mira sus fotos viejas, y solo desea que esté bien, en calma.",
+      "scene": {
+        "type": "gallery",
+        "transition": "page"
+      }
+    },
+    {
+      "text": "Pero le pesan sus errores: mintió, escondió cosas, usó máscaras.",
+      "scene": {
+        "type": "mistakes",
+        "transition": "ink"
+      }
+    },
+    {
+      "text": "Quedaron huecos sin llenar, y cosas que ya no regresan.",
+      "scene": {
+        "type": "voids",
+        "transition": "blur"
+      }
+    },
+    {
+      "text": "Entonces escribe, en la libreta y en el celular, y cada palabra pesa menos.",
+      "scene": {
+        "type": "writing",
+        "transition": "page"
+      }
+    },
+    {
+      "text": "A veces escribe en vivo, y la gente le llena la pantalla de corazones.",
+      "scene": {
+        "type": "live",
+        "transition": "leak"
+      }
+    },
+    {
+      "text": "En la fiesta se siente vacío; frente al micrófono, por fin es feliz.",
+      "scene": {
+        "type": "party",
+        "transition": "ink"
+      }
+    },
+    {
+      "text": "Acepta lo que hizo, aprende, y se levanta.",
+      "scene": {
+        "type": "rise",
+        "transition": "blur"
+      }
+    },
+    {
+      "text": "Amanece. Escribe la última línea, abre la ventana, y grita que lo consiguió.",
+      "scene": {
+        "type": "dawn",
+        "transition": "leak"
+      }
+    },
+    {
+      "text": "Escribir no borra el pasado, pero lo vuelve liviano.",
+      "scene": {
+        "type": "reflect",
+        "transition": "page"
+      }
+    },
+    {
+      "text": "¿Qué canción quieres que cuente ahora? Entra a mi live, aquí abajo a la izquierda, y coméntala.",
+      "scene": {
+        "type": "cta",
+        "transition": "blur"
+      }
+    }
+  ]
+}
