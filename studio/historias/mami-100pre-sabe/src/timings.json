@@ -701,288 +701,303 @@
   },
   {
    "id": "nino",
-   "text": "Como cuando era niño y se quedaban en el cine hasta el último crédito, por si aparecía otra escena.",
+   "text": "Como cuando era niño y se quedaban en el cine hasta el último crédito, por si la película guardaba una sorpresa más.",
    "start": 38.478,
-   "end": 43.831,
+   "end": 44.906,
    "words": [
     {
      "w": "Como",
      "start": 38.478,
-     "end": 38.746
+     "end": 38.751
     },
     {
      "w": "cuando",
-     "start": 38.746,
-     "end": 39.11
+     "start": 38.751,
+     "end": 39.122
     },
     {
      "w": "era",
-     "start": 39.11,
-     "end": 39.33
+     "start": 39.122,
+     "end": 39.347
     },
     {
      "w": "niño",
-     "start": 39.33,
-     "end": 39.598
+     "start": 39.347,
+     "end": 39.62
     },
     {
      "w": "y",
-     "start": 39.598,
-     "end": 39.675
+     "start": 39.62,
+     "end": 39.698
     },
     {
      "w": "se",
-     "start": 39.675,
-     "end": 39.847
+     "start": 39.698,
+     "end": 39.874
     },
     {
      "w": "quedaban",
-     "start": 39.847,
-     "end": 40.259
+     "start": 39.874,
+     "end": 40.293
     },
     {
      "w": "en",
-     "start": 40.259,
-     "end": 40.431
+     "start": 40.293,
+     "end": 40.469
     },
     {
      "w": "el",
-     "start": 40.431,
-     "end": 40.604
+     "start": 40.469,
+     "end": 40.645
     },
     {
      "w": "cine",
-     "start": 40.604,
-     "end": 40.872
+     "start": 40.645,
+     "end": 40.918
     },
     {
      "w": "hasta",
-     "start": 40.872,
-     "end": 41.14
+     "start": 40.918,
+     "end": 41.191
     },
     {
      "w": "el",
-     "start": 41.14,
-     "end": 41.312
+     "start": 41.191,
+     "end": 41.367
     },
     {
      "w": "último",
-     "start": 41.312,
-     "end": 41.676
+     "start": 41.367,
+     "end": 41.738
     },
     {
      "w": "crédito,",
-     "start": 41.676,
-     "end": 42.088
+     "start": 41.738,
+     "end": 42.158
     },
     {
      "w": "por",
-     "start": 42.378,
-     "end": 42.587
+     "start": 42.528,
+     "end": 42.747
     },
     {
      "w": "si",
-     "start": 42.587,
-     "end": 42.75
+     "start": 42.747,
+     "end": 42.919
     },
     {
-     "w": "aparecía",
-     "start": 42.75,
-     "end": 43.232
+     "w": "la",
+     "start": 42.919,
+     "end": 43.091
     },
     {
-     "w": "otra",
-     "start": 43.232,
-     "end": 43.486
+     "w": "película",
+     "start": 43.091,
+     "end": 43.55
     },
     {
-     "w": "escena.",
-     "start": 43.486,
-     "end": 43.831
+     "w": "guardaba",
+     "start": 43.55,
+     "end": 44.008
+    },
+    {
+     "w": "una",
+     "start": 44.008,
+     "end": 44.228
+    },
+    {
+     "w": "sorpresa",
+     "start": 44.228,
+     "end": 44.686
+    },
+    {
+     "w": "más.",
+     "start": 44.686,
+     "end": 44.906
     }
    ]
   },
   {
    "id": "sala",
-   "text": "Por eso sigue ahí, en la sala vacía, esperando otra escena en la que ella vuelva a salir.",
-   "start": 44.251,
-   "end": 48.925,
+   "text": "Por eso sigue ahí, en la sala vacía, esperando que la película siga y ella vuelva a aparecer.",
+   "start": 45.326,
+   "end": 50.499,
    "words": [
     {
      "w": "Por",
-     "start": 44.251,
-     "end": 44.484
+     "start": 45.326,
+     "end": 45.558
     },
     {
      "w": "eso",
-     "start": 44.484,
-     "end": 44.716
+     "start": 45.558,
+     "end": 45.791
     },
     {
      "w": "sigue",
-     "start": 44.716,
-     "end": 44.999
+     "start": 45.791,
+     "end": 46.074
     },
     {
      "w": "ahí,",
-     "start": 44.999,
-     "end": 45.181
+     "start": 46.074,
+     "end": 46.256
     },
     {
      "w": "en",
-     "start": 45.291,
-     "end": 45.46
+     "start": 46.376,
+     "end": 46.543
     },
     {
      "w": "la",
-     "start": 45.46,
-     "end": 45.629
+     "start": 46.543,
+     "end": 46.71
     },
     {
      "w": "sala",
-     "start": 45.629,
-     "end": 45.892
+     "start": 46.71,
+     "end": 46.97
     },
     {
      "w": "vacía,",
-     "start": 45.892,
-     "end": 46.201
+     "start": 46.97,
+     "end": 47.276
     },
     {
      "w": "esperando",
-     "start": 46.451,
-     "end": 46.955
-    },
-    {
-     "w": "otra",
-     "start": 46.955,
-     "end": 47.198
-    },
-    {
-     "w": "escena",
-     "start": 47.198,
-     "end": 47.528
-    },
-    {
-     "w": "en",
-     "start": 47.528,
-     "end": 47.684
-    },
-    {
-     "w": "la",
-     "start": 47.684,
-     "end": 47.84
+     "start": 47.556,
+     "end": 48.116
     },
     {
      "w": "que",
-     "start": 47.84,
-     "end": 47.996
+     "start": 48.116,
+     "end": 48.289
+    },
+    {
+     "w": "la",
+     "start": 48.289,
+     "end": 48.463
+    },
+    {
+     "w": "película",
+     "start": 48.463,
+     "end": 48.926
+    },
+    {
+     "w": "siga",
+     "start": 48.926,
+     "end": 49.197
+    },
+    {
+     "w": "y",
+     "start": 49.197,
+     "end": 49.274
     },
     {
      "w": "ella",
-     "start": 47.996,
-     "end": 48.196
+     "start": 49.274,
+     "end": 49.496
     },
     {
      "w": "vuelva",
-     "start": 48.196,
-     "end": 48.526
+     "start": 49.496,
+     "end": 49.863
     },
     {
      "w": "a",
-     "start": 48.526,
-     "end": 48.639
+     "start": 49.863,
+     "end": 49.988
     },
     {
-     "w": "salir.",
-     "start": 48.639,
-     "end": 48.925
+     "w": "aparecer.",
+     "start": 49.988,
+     "end": 50.499
     }
    ]
   },
   {
    "id": "live",
    "text": "¿Qué canción quieres que cuente después? Entra a mi live y pídela en los comentarios.",
-   "start": 49.325,
-   "end": 53.774,
+   "start": 50.899,
+   "end": 55.348,
    "words": [
     {
      "w": "¿Qué",
-     "start": 49.325,
-     "end": 49.496
+     "start": 50.899,
+     "end": 51.07
     },
     {
      "w": "canción",
-     "start": 49.496,
-     "end": 49.905
+     "start": 51.07,
+     "end": 51.479
     },
     {
      "w": "quieres",
-     "start": 49.905,
-     "end": 50.265
+     "start": 51.479,
+     "end": 51.84
     },
     {
      "w": "que",
-     "start": 50.265,
-     "end": 50.436
+     "start": 51.839,
+     "end": 52.01
     },
     {
      "w": "cuente",
-     "start": 50.436,
-     "end": 50.797
+     "start": 52.01,
+     "end": 52.371
     },
     {
      "w": "después?",
-     "start": 50.797,
-     "end": 51.205
+     "start": 52.371,
+     "end": 52.779
     },
     {
      "w": "Entra",
-     "start": 51.465,
-     "end": 51.774
+     "start": 53.039,
+     "end": 53.348
     },
     {
      "w": "a",
-     "start": 51.774,
-     "end": 51.895
+     "start": 53.348,
+     "end": 53.469
     },
     {
      "w": "mi",
-     "start": 51.895,
-     "end": 52.064
+     "start": 53.469,
+     "end": 53.638
     },
     {
      "w": "live",
-     "start": 52.064,
-     "end": 52.325
+     "start": 53.638,
+     "end": 53.899
     },
     {
      "w": "y",
-     "start": 52.325,
-     "end": 52.4
+     "start": 53.899,
+     "end": 53.974
     },
     {
      "w": "pídela",
-     "start": 52.4,
-     "end": 52.755
+     "start": 53.974,
+     "end": 54.329
     },
     {
      "w": "en",
-     "start": 52.755,
-     "end": 52.924
+     "start": 54.329,
+     "end": 54.498
     },
     {
      "w": "los",
-     "start": 52.924,
-     "end": 53.139
+     "start": 54.498,
+     "end": 54.713
     },
     {
      "w": "comentarios.",
-     "start": 53.139,
-     "end": 53.774
+     "start": 54.713,
+     "end": 55.348
     }
    ]
   }
  ],
- "voiceEnd": 53.774
+ "voiceEnd": 55.348
 }

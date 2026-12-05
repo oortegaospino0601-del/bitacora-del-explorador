@@ -67,8 +67,8 @@ const ScreenContent: React.FC<{t: number; gt: number}> = ({t, gt}) => {
         </g>
         {/* esperanza: una luz cálida y una silueta que podría ser ella */}
         <g opacity={hope * (1 - live)}>
-          <rect x={SX} y={SY} width={SWD} height={SHT} fill="url(#hopeglow)" opacity={0.5 + 0.3 * noise(gt * 6, 3)} />
-          <g transform={`translate(${SX + SWD / 2} ${SY + SHT - 40}) scale(0.95)`} opacity={0.5 + 0.2 * noise(gt * 4, 8)} filter="url(#blur4)">
+          <rect x={SX} y={SY} width={SWD} height={SHT} fill="url(#hopeglow)" opacity={0.65 + 0.3 * noise(gt * 6, 3)} />
+          <g transform={`translate(${SX + SWD / 2} ${SY + SHT - 40}) scale(0.95)`} opacity={0.68 + 0.2 * noise(gt * 4, 8)} filter="url(#blur2)">
             <Person look={ELLA} t={gt} seed={9} pose={{view: 'front', smile: 0.4, blink: false}} light={{shadow: 0}} />
           </g>
         </g>

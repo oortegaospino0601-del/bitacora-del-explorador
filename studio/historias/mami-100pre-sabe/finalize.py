@@ -1,0 +1,44 @@
+#!/usr/bin/env python3
+"""Detecta fotogramas corruptos en una secuencia JPEG, los re-renderiza y codifica el MP4.
+
+Uso: python3 finalize.py frames_dir bundle_dir salida.mp4
+Un fotograma es sospechoso si difiere mucho de sus dos vecinos mientras los vecinos
+se parecen entre sí (parpadeo de un solo cuadro).
+"""
+import subprocess, sys
+from pathlib import Path
+import numpy as np
+from PIL import Image
+
+frames = Path(sys.argv[1]); bundle = sys.argv[2]; out = sys.argv[3]
+files = sorted(frames.glob("element-*.jpeg"))
+def small(p):
+    return np.asarray(Image.open(p).convert("L").resize((135, 240)), dtype=np.float32)
+
+def scan():
+    arr = [small(f) for f in files]
+    bad = []
+    for i in range(1, len(arr) - 1):
+        a = np.abs(arr[i] - arr[i - 1]).mean()
+        b = np.abs(arr[i] - arr[i + 1]).mean()
+        c = np.abs(arr[i - 1] - arr[i + 1]).mean()
+        if min(a, b) > 9 and min(a, b) > 2.5 * c + 3:
+            bad.append((i, round(a, 1), round(b, 1), round(c, 1)))
+    return bad
+
+for rnd in range(4):
+    bad = scan()
+    print(f"ronda {rnd}: {len(bad)} sospechosos {bad[:20]}", flush=True)
+    if not bad:
+        break
+    for i, *_ in bad:
+        f = files[i]
+        subprocess.run(["npx", "remotion", "still", bundle, "Cine", str(f), f"--frame={i}", "--image-format=jpeg",
+                        "--jpeg-quality=95", "--browser-executable=/opt/pw-browsers/chromium", "--log=error"],
+                       check=True, cwd=str(Path(__file__).resolve().parents[2]))
+subprocess.run(["ffmpeg", "-y", "-v", "error", "-framerate", "30", "-i", str(frames / "element-%04d.jpeg"),
+                "-i", str(Path(__file__).parent / "public" / "narration.wav"),
+                "-af", "loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000,apad", "-c:v", "libx264", "-preset", "slow", "-crf", "17",
+                "-pix_fmt", "yuv420p", "-profile:v", "high", "-movflags", "+faststart",
+                "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-shortest", out], check=True)
+print("MP4:", out)
