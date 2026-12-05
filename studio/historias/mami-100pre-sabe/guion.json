@@ -1,0 +1,61 @@
+{
+ "slug": "mami-100pre-sabe",
+ "song": "MAMI 100PRE SABE",
+ "artists": "Álvaro Díaz & Nsqk",
+ "sentences": [
+  {
+   "id": "hook",
+   "text": "Puedes engañar a todos con un «estoy bien». A una mamá, nunca.",
+   "gap": 0.32
+  },
+  {
+   "id": "llamada",
+   "text": "Esa noche lo llamó la mamá de su ex. Él dudó… y contestó.",
+   "gap": 0.4
+  },
+  {
+   "id": "pregunta",
+   "text": "Ella le preguntó por su hija: si ya no se hablaban.",
+   "gap": 0.3
+  },
+  {
+   "id": "mentira",
+   "text": "Y él, sin saber qué decir, inventó lo fácil: que no se dio, que los dos estaban bien… él, incluso mejor.",
+   "gap": 0.38
+  },
+  {
+   "id": "silencio",
+   "text": "Del otro lado, ese silencio de mamá que ya sabe que le estás mintiendo.",
+   "gap": 0.55
+  },
+  {
+   "id": "pantallas",
+   "text": "Porque el que estaba mejor seguía viendo sus fotos, su chat sin responder, sus lives a escondidas.",
+   "gap": 0.4
+  },
+  {
+   "id": "recuerdo",
+   "text": "Y extrañaba ir al cine con ella, que siempre le robaba las palomitas.",
+   "gap": 0.5
+  },
+  {
+   "id": "vozmama",
+   "text": "Esa noche le llegó un audio de su propia mamá: que esto podía ser el comienzo de algo lindo, que no todo final cierra la historia.",
+   "gap": 0.42
+  },
+  {
+   "id": "nino",
+   "text": "Como cuando era niño y se quedaban en el cine hasta el último crédito, por si la película guardaba una sorpresa más.",
+   "gap": 0.42
+  },
+  {
+   "id": "sala",
+   "text": "Por eso sigue ahí, en la sala vacía, esperando que la película siga y ella vuelva a aparecer.",
+   "gap": 0.4
+  },
+  {
+   "id": "live",
+   "text": "¿Qué canción quieres que cuente después? Entra a mi live y pídela en los comentarios."
+  }
+ ]
+}

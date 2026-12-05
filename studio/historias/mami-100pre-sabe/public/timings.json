@@ -1,0 +1,988 @@
+{
+ "sentences": [
+  {
+   "id": "hook",
+   "text": "Puedes engañar a todos con un «estoy bien». A una mamá, nunca.",
+   "start": 0.08,
+   "end": 3.386,
+   "words": [
+    {
+     "w": "Puedes",
+     "start": 0.08,
+     "end": 0.413
+    },
+    {
+     "w": "engañar",
+     "start": 0.413,
+     "end": 0.833
+    },
+    {
+     "w": "a",
+     "start": 0.833,
+     "end": 0.947
+    },
+    {
+     "w": "todos",
+     "start": 0.947,
+     "end": 1.236
+    },
+    {
+     "w": "con",
+     "start": 1.236,
+     "end": 1.438
+    },
+    {
+     "w": "un",
+     "start": 1.438,
+     "end": 1.596
+    },
+    {
+     "w": "«estoy",
+     "start": 1.596,
+     "end": 1.885
+    },
+    {
+     "w": "bien».",
+     "start": 1.885,
+     "end": 2.13
+    },
+    {
+     "w": "A",
+     "start": 2.34,
+     "end": 2.507
+    },
+    {
+     "w": "una",
+     "start": 2.507,
+     "end": 2.801
+    },
+    {
+     "w": "mamá,",
+     "start": 2.801,
+     "end": 3.16
+    },
+    {
+     "w": "nunca.",
+     "start": 3.29,
+     "end": 3.386
+    }
+   ]
+  },
+  {
+   "id": "llamada",
+   "text": "Esa noche lo llamó la mamá de su ex. Él dudó… y contestó.",
+   "start": 3.706,
+   "end": 6.91,
+   "words": [
+    {
+     "w": "Esa",
+     "start": 3.706,
+     "end": 3.915
+    },
+    {
+     "w": "noche",
+     "start": 3.915,
+     "end": 4.215
+    },
+    {
+     "w": "lo",
+     "start": 4.215,
+     "end": 4.378
+    },
+    {
+     "w": "llamó",
+     "start": 4.378,
+     "end": 4.632
+    },
+    {
+     "w": "la",
+     "start": 4.632,
+     "end": 4.796
+    },
+    {
+     "w": "mamá",
+     "start": 4.796,
+     "end": 5.05
+    },
+    {
+     "w": "de",
+     "start": 5.05,
+     "end": 5.214
+    },
+    {
+     "w": "su",
+     "start": 5.214,
+     "end": 5.377
+    },
+    {
+     "w": "ex.",
+     "start": 5.377,
+     "end": 5.586
+    },
+    {
+     "w": "Él",
+     "start": 5.746,
+     "end": 5.942
+    },
+    {
+     "w": "dudó…",
+     "start": 5.942,
+     "end": 6.247
+    },
+    {
+     "w": "y",
+     "start": 6.247,
+     "end": 6.334
+    },
+    {
+     "w": "contestó.",
+     "start": 6.334,
+     "end": 6.91
+    }
+   ]
+  },
+  {
+   "id": "pregunta",
+   "text": "Ella le preguntó por su hija: si ya no se hablaban.",
+   "start": 7.31,
+   "end": 10.164,
+   "words": [
+    {
+     "w": "Ella",
+     "start": 7.31,
+     "end": 7.539
+    },
+    {
+     "w": "le",
+     "start": 7.539,
+     "end": 7.718
+    },
+    {
+     "w": "preguntó",
+     "start": 7.718,
+     "end": 8.245
+    },
+    {
+     "w": "por",
+     "start": 8.245,
+     "end": 8.473
+    },
+    {
+     "w": "su",
+     "start": 8.473,
+     "end": 8.652
+    },
+    {
+     "w": "hija:",
+     "start": 8.652,
+     "end": 8.88
+    },
+    {
+     "w": "si",
+     "start": 9.01,
+     "end": 9.191
+    },
+    {
+     "w": "ya",
+     "start": 9.191,
+     "end": 9.372
+    },
+    {
+     "w": "no",
+     "start": 9.372,
+     "end": 9.552
+    },
+    {
+     "w": "se",
+     "start": 9.552,
+     "end": 9.733
+    },
+    {
+     "w": "hablaban.",
+     "start": 9.733,
+     "end": 10.164
+    }
+   ]
+  },
+  {
+   "id": "mentira",
+   "text": "Y él, sin saber qué decir, inventó lo fácil: que no se dio, que los dos estaban bien… él, incluso mejor.",
+   "start": 10.464,
+   "end": 16.313,
+   "words": [
+    {
+     "w": "Y",
+     "start": 10.464,
+     "end": 10.546
+    },
+    {
+     "w": "él,",
+     "start": 10.546,
+     "end": 10.731
+    },
+    {
+     "w": "sin",
+     "start": 10.731,
+     "end": 10.967
+    },
+    {
+     "w": "saber",
+     "start": 10.967,
+     "end": 11.306
+    },
+    {
+     "w": "qué",
+     "start": 11.306,
+     "end": 11.49
+    },
+    {
+     "w": "decir,",
+     "start": 11.49,
+     "end": 11.829
+    },
+    {
+     "w": "inventó",
+     "start": 11.829,
+     "end": 12.321
+    },
+    {
+     "w": "lo",
+     "start": 12.321,
+     "end": 12.506
+    },
+    {
+     "w": "fácil:",
+     "start": 12.506,
+     "end": 12.844
+    },
+    {
+     "w": "que",
+     "start": 13.224,
+     "end": 13.406
+    },
+    {
+     "w": "no",
+     "start": 13.406,
+     "end": 13.588
+    },
+    {
+     "w": "se",
+     "start": 13.588,
+     "end": 13.769
+    },
+    {
+     "w": "dio,",
+     "start": 13.769,
+     "end": 14.002
+    },
+    {
+     "w": "que",
+     "start": 14.002,
+     "end": 14.183
+    },
+    {
+     "w": "los",
+     "start": 14.183,
+     "end": 14.415
+    },
+    {
+     "w": "dos",
+     "start": 14.415,
+     "end": 14.648
+    },
+    {
+     "w": "estaban",
+     "start": 14.648,
+     "end": 15.082
+    },
+    {
+     "w": "bien…",
+     "start": 15.082,
+     "end": 15.364
+    },
+    {
+     "w": "él,",
+     "start": 15.364,
+     "end": 15.546
+    },
+    {
+     "w": "incluso",
+     "start": 15.546,
+     "end": 15.98
+    },
+    {
+     "w": "mejor.",
+     "start": 15.98,
+     "end": 16.313
+    }
+   ]
+  },
+  {
+   "id": "silencio",
+   "text": "Del otro lado, ese silencio de mamá que ya sabe que le estás mintiendo.",
+   "start": 16.693,
+   "end": 20.585,
+   "words": [
+    {
+     "w": "Del",
+     "start": 16.693,
+     "end": 16.897
+    },
+    {
+     "w": "otro",
+     "start": 16.897,
+     "end": 17.145
+    },
+    {
+     "w": "lado,",
+     "start": 17.145,
+     "end": 17.393
+    },
+    {
+     "w": "ese",
+     "start": 17.603,
+     "end": 17.829
+    },
+    {
+     "w": "silencio",
+     "start": 17.829,
+     "end": 18.302
+    },
+    {
+     "w": "de",
+     "start": 18.302,
+     "end": 18.479
+    },
+    {
+     "w": "mamá",
+     "start": 18.479,
+     "end": 18.755
+    },
+    {
+     "w": "que",
+     "start": 18.755,
+     "end": 18.932
+    },
+    {
+     "w": "ya",
+     "start": 18.932,
+     "end": 19.109
+    },
+    {
+     "w": "sabe",
+     "start": 19.109,
+     "end": 19.385
+    },
+    {
+     "w": "que",
+     "start": 19.385,
+     "end": 19.562
+    },
+    {
+     "w": "le",
+     "start": 19.562,
+     "end": 19.739
+    },
+    {
+     "w": "estás",
+     "start": 19.739,
+     "end": 20.064
+    },
+    {
+     "w": "mintiendo.",
+     "start": 20.064,
+     "end": 20.585
+    }
+   ]
+  },
+  {
+   "id": "pantallas",
+   "text": "Porque el que estaba mejor seguía viendo sus fotos, su chat sin responder, sus lives a escondidas.",
+   "start": 21.135,
+   "end": 26.379,
+   "words": [
+    {
+     "w": "Porque",
+     "start": 21.135,
+     "end": 21.427
+    },
+    {
+     "w": "el",
+     "start": 21.427,
+     "end": 21.586
+    },
+    {
+     "w": "que",
+     "start": 21.586,
+     "end": 21.745
+    },
+    {
+     "w": "estaba",
+     "start": 21.745,
+     "end": 22.081
+    },
+    {
+     "w": "mejor",
+     "start": 22.081,
+     "end": 22.373
+    },
+    {
+     "w": "seguía",
+     "start": 22.373,
+     "end": 22.665
+    },
+    {
+     "w": "viendo",
+     "start": 22.665,
+     "end": 23.001
+    },
+    {
+     "w": "sus",
+     "start": 23.001,
+     "end": 23.204
+    },
+    {
+     "w": "fotos,",
+     "start": 23.204,
+     "end": 23.495
+    },
+    {
+     "w": "su",
+     "start": 23.735,
+     "end": 23.919
+    },
+    {
+     "w": "chat",
+     "start": 23.919,
+     "end": 24.205
+    },
+    {
+     "w": "sin",
+     "start": 24.205,
+     "end": 24.44
+    },
+    {
+     "w": "responder,",
+     "start": 24.44,
+     "end": 25.032
+    },
+    {
+     "w": "sus",
+     "start": 25.032,
+     "end": 25.267
+    },
+    {
+     "w": "lives",
+     "start": 25.267,
+     "end": 25.604
+    },
+    {
+     "w": "a",
+     "start": 25.604,
+     "end": 25.736
+    },
+    {
+     "w": "escondidas.",
+     "start": 25.736,
+     "end": 26.379
+    }
+   ]
+  },
+  {
+   "id": "recuerdo",
+   "text": "Y extrañaba ir al cine con ella, que siempre le robaba las palomitas.",
+   "start": 26.779,
+   "end": 30.629,
+   "words": [
+    {
+     "w": "Y",
+     "start": 26.779,
+     "end": 26.858
+    },
+    {
+     "w": "extrañaba",
+     "start": 26.858,
+     "end": 27.474
+    },
+    {
+     "w": "ir",
+     "start": 27.474,
+     "end": 27.65
+    },
+    {
+     "w": "al",
+     "start": 27.65,
+     "end": 27.826
+    },
+    {
+     "w": "cine",
+     "start": 27.826,
+     "end": 28.1
+    },
+    {
+     "w": "con",
+     "start": 28.1,
+     "end": 28.325
+    },
+    {
+     "w": "ella,",
+     "start": 28.325,
+     "end": 28.549
+    },
+    {
+     "w": "que",
+     "start": 28.779,
+     "end": 28.948
+    },
+    {
+     "w": "siempre",
+     "start": 28.948,
+     "end": 29.349
+    },
+    {
+     "w": "le",
+     "start": 29.349,
+     "end": 29.518
+    },
+    {
+     "w": "robaba",
+     "start": 29.518,
+     "end": 29.873
+    },
+    {
+     "w": "las",
+     "start": 29.873,
+     "end": 30.088
+    },
+    {
+     "w": "palomitas.",
+     "start": 30.088,
+     "end": 30.629
+    }
+   ]
+  },
+  {
+   "id": "vozmama",
+   "text": "Esa noche le llegó un audio de su propia mamá: que esto podía ser el comienzo de algo lindo, que no todo final cierra la historia.",
+   "start": 31.129,
+   "end": 38.058,
+   "words": [
+    {
+     "w": "Esa",
+     "start": 31.129,
+     "end": 31.34
+    },
+    {
+     "w": "noche",
+     "start": 31.34,
+     "end": 31.641
+    },
+    {
+     "w": "le",
+     "start": 31.641,
+     "end": 31.806
+    },
+    {
+     "w": "llegó",
+     "start": 31.806,
+     "end": 32.061
+    },
+    {
+     "w": "un",
+     "start": 32.061,
+     "end": 32.226
+    },
+    {
+     "w": "audio",
+     "start": 32.226,
+     "end": 32.527
+    },
+    {
+     "w": "de",
+     "start": 32.527,
+     "end": 32.692
+    },
+    {
+     "w": "su",
+     "start": 32.692,
+     "end": 32.856
+    },
+    {
+     "w": "propia",
+     "start": 32.856,
+     "end": 33.204
+    },
+    {
+     "w": "mamá:",
+     "start": 33.204,
+     "end": 33.459
+    },
+    {
+     "w": "que",
+     "start": 33.839,
+     "end": 33.999
+    },
+    {
+     "w": "esto",
+     "start": 33.999,
+     "end": 34.247
+    },
+    {
+     "w": "podía",
+     "start": 34.247,
+     "end": 34.54
+    },
+    {
+     "w": "ser",
+     "start": 34.54,
+     "end": 34.744
+    },
+    {
+     "w": "el",
+     "start": 34.744,
+     "end": 34.903
+    },
+    {
+     "w": "comienzo",
+     "start": 34.903,
+     "end": 35.329
+    },
+    {
+     "w": "de",
+     "start": 35.329,
+     "end": 35.489
+    },
+    {
+     "w": "algo",
+     "start": 35.489,
+     "end": 35.737
+    },
+    {
+     "w": "lindo,",
+     "start": 35.737,
+     "end": 36.029
+    },
+    {
+     "w": "que",
+     "start": 36.289,
+     "end": 36.456
+    },
+    {
+     "w": "no",
+     "start": 36.456,
+     "end": 36.623
+    },
+    {
+     "w": "todo",
+     "start": 36.623,
+     "end": 36.882
+    },
+    {
+     "w": "final",
+     "start": 36.882,
+     "end": 37.188
+    },
+    {
+     "w": "cierra",
+     "start": 37.188,
+     "end": 37.493
+    },
+    {
+     "w": "la",
+     "start": 37.493,
+     "end": 37.66
+    },
+    {
+     "w": "historia.",
+     "start": 37.66,
+     "end": 38.058
+    }
+   ]
+  },
+  {
+   "id": "nino",
+   "text": "Como cuando era niño y se quedaban en el cine hasta el último crédito, por si aparecía otra escena.",
+   "start": 38.478,
+   "end": 43.831,
+   "words": [
+    {
+     "w": "Como",
+     "start": 38.478,
+     "end": 38.746
+    },
+    {
+     "w": "cuando",
+     "start": 38.746,
+     "end": 39.11
+    },
+    {
+     "w": "era",
+     "start": 39.11,
+     "end": 39.33
+    },
+    {
+     "w": "niño",
+     "start": 39.33,
+     "end": 39.598
+    },
+    {
+     "w": "y",
+     "start": 39.598,
+     "end": 39.675
+    },
+    {
+     "w": "se",
+     "start": 39.675,
+     "end": 39.847
+    },
+    {
+     "w": "quedaban",
+     "start": 39.847,
+     "end": 40.259
+    },
+    {
+     "w": "en",
+     "start": 40.259,
+     "end": 40.431
+    },
+    {
+     "w": "el",
+     "start": 40.431,
+     "end": 40.604
+    },
+    {
+     "w": "cine",
+     "start": 40.604,
+     "end": 40.872
+    },
+    {
+     "w": "hasta",
+     "start": 40.872,
+     "end": 41.14
+    },
+    {
+     "w": "el",
+     "start": 41.14,
+     "end": 41.312
+    },
+    {
+     "w": "último",
+     "start": 41.312,
+     "end": 41.676
+    },
+    {
+     "w": "crédito,",
+     "start": 41.676,
+     "end": 42.088
+    },
+    {
+     "w": "por",
+     "start": 42.378,
+     "end": 42.587
+    },
+    {
+     "w": "si",
+     "start": 42.587,
+     "end": 42.75
+    },
+    {
+     "w": "aparecía",
+     "start": 42.75,
+     "end": 43.232
+    },
+    {
+     "w": "otra",
+     "start": 43.232,
+     "end": 43.486
+    },
+    {
+     "w": "escena.",
+     "start": 43.486,
+     "end": 43.831
+    }
+   ]
+  },
+  {
+   "id": "sala",
+   "text": "Por eso sigue ahí, en la sala vacía, esperando otra escena en la que ella vuelva a salir.",
+   "start": 44.251,
+   "end": 48.925,
+   "words": [
+    {
+     "w": "Por",
+     "start": 44.251,
+     "end": 44.484
+    },
+    {
+     "w": "eso",
+     "start": 44.484,
+     "end": 44.716
+    },
+    {
+     "w": "sigue",
+     "start": 44.716,
+     "end": 44.999
+    },
+    {
+     "w": "ahí,",
+     "start": 44.999,
+     "end": 45.181
+    },
+    {
+     "w": "en",
+     "start": 45.291,
+     "end": 45.46
+    },
+    {
+     "w": "la",
+     "start": 45.46,
+     "end": 45.629
+    },
+    {
+     "w": "sala",
+     "start": 45.629,
+     "end": 45.892
+    },
+    {
+     "w": "vacía,",
+     "start": 45.892,
+     "end": 46.201
+    },
+    {
+     "w": "esperando",
+     "start": 46.451,
+     "end": 46.955
+    },
+    {
+     "w": "otra",
+     "start": 46.955,
+     "end": 47.198
+    },
+    {
+     "w": "escena",
+     "start": 47.198,
+     "end": 47.528
+    },
+    {
+     "w": "en",
+     "start": 47.528,
+     "end": 47.684
+    },
+    {
+     "w": "la",
+     "start": 47.684,
+     "end": 47.84
+    },
+    {
+     "w": "que",
+     "start": 47.84,
+     "end": 47.996
+    },
+    {
+     "w": "ella",
+     "start": 47.996,
+     "end": 48.196
+    },
+    {
+     "w": "vuelva",
+     "start": 48.196,
+     "end": 48.526
+    },
+    {
+     "w": "a",
+     "start": 48.526,
+     "end": 48.639
+    },
+    {
+     "w": "salir.",
+     "start": 48.639,
+     "end": 48.925
+    }
+   ]
+  },
+  {
+   "id": "live",
+   "text": "¿Qué canción quieres que cuente después? Entra a mi live y pídela en los comentarios.",
+   "start": 49.325,
+   "end": 53.774,
+   "words": [
+    {
+     "w": "¿Qué",
+     "start": 49.325,
+     "end": 49.496
+    },
+    {
+     "w": "canción",
+     "start": 49.496,
+     "end": 49.905
+    },
+    {
+     "w": "quieres",
+     "start": 49.905,
+     "end": 50.265
+    },
+    {
+     "w": "que",
+     "start": 50.265,
+     "end": 50.436
+    },
+    {
+     "w": "cuente",
+     "start": 50.436,
+     "end": 50.797
+    },
+    {
+     "w": "después?",
+     "start": 50.797,
+     "end": 51.205
+    },
+    {
+     "w": "Entra",
+     "start": 51.465,
+     "end": 51.774
+    },
+    {
+     "w": "a",
+     "start": 51.774,
+     "end": 51.895
+    },
+    {
+     "w": "mi",
+     "start": 51.895,
+     "end": 52.064
+    },
+    {
+     "w": "live",
+     "start": 52.064,
+     "end": 52.325
+    },
+    {
+     "w": "y",
+     "start": 52.325,
+     "end": 52.4
+    },
+    {
+     "w": "pídela",
+     "start": 52.4,
+     "end": 52.755
+    },
+    {
+     "w": "en",
+     "start": 52.755,
+     "end": 52.924
+    },
+    {
+     "w": "los",
+     "start": 52.924,
+     "end": 53.139
+    },
+    {
+     "w": "comentarios.",
+     "start": 53.139,
+     "end": 53.774
+    }
+   ]
+  }
+ ],
+ "voiceEnd": 53.774
+}
