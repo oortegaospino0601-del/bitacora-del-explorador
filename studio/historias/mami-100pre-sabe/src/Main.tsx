@@ -11,7 +11,7 @@ import {S4CineElla} from './scenes/S4CineElla';
 import {S5Audio} from './scenes/S5Audio';
 import {S6Sala} from './scenes/S6Sala';
 
-export const TOTAL = Math.round((timings.voiceEnd + 2.65) * 10) / 10;
+export const TOTAL = Math.round((timings.voiceEnd + 1.35) * 10) / 10;
 const ARROW_T0 = 50.7;
 
 // límites de escenas (s)
