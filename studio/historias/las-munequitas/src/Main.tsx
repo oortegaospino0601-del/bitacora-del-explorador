@@ -51,7 +51,12 @@ export const Main: React.FC = () => {
           </radialGradient>
         </defs>
         <defs>
-          <filter id="whip" x="-10%" y="-10%" width="120%" height="120%">
+          <filter id="screenBlur" filterUnits="userSpaceOnUse" x={-40} y={-40} width={1160} height={2000}>
+            <feGaussianBlur stdDeviation={10} />
+          </filter>
+        </defs>
+        <defs>
+          <filter id="whip" filterUnits="userSpaceOnUse" x={-40} y={-40} width={1160} height={2000}>
             <feGaussianBlur stdDeviation={`0 ${whip}`} />
           </filter>
         </defs>

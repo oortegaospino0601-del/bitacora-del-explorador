@@ -179,7 +179,7 @@ export const S6Noche: React.FC<{gt: number}> = ({gt}) => {
 
   return (
     <g>
-      <g filter={backBlur ? 'url(#blur10)' : undefined}>
+      <g filter={backBlur ? 'url(#screenBlur)' : undefined}>
         <Camera cam={cam} t={t}>
           <RoomBack t={t} night={1} shutter={0.15} viewNode={<NightView t={t} rain={rain} />} id="s6" fanLight={0} />
           {/* luz de luna desde la ventana */}
