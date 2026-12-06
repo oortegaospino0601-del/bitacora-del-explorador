@@ -1,0 +1,963 @@
+{
+ "sentences": [
+  {
+   "id": "hook",
+   "text": "Todo el barrio le advirtió que ese muchacho era peligro. Y a ella… justo eso le encantó.",
+   "start": 0.08,
+   "end": 4.998,
+   "words": [
+    {
+     "w": "Todo",
+     "start": 0.08,
+     "end": 0.337
+    },
+    {
+     "w": "el",
+     "start": 0.337,
+     "end": 0.502
+    },
+    {
+     "w": "barrio",
+     "start": 0.502,
+     "end": 0.805
+    },
+    {
+     "w": "le",
+     "start": 0.805,
+     "end": 0.97
+    },
+    {
+     "w": "advirtió",
+     "start": 0.97,
+     "end": 1.457
+    },
+    {
+     "w": "que",
+     "start": 1.457,
+     "end": 1.622
+    },
+    {
+     "w": "ese",
+     "start": 1.622,
+     "end": 1.833
+    },
+    {
+     "w": "muchacho",
+     "start": 1.833,
+     "end": 2.274
+    },
+    {
+     "w": "era",
+     "start": 2.274,
+     "end": 2.485
+    },
+    {
+     "w": "peligro.",
+     "start": 2.485,
+     "end": 2.88
+    },
+    {
+     "w": "Y",
+     "start": 3.24,
+     "end": 3.325
+    },
+    {
+     "w": "a",
+     "start": 3.325,
+     "end": 3.462
+    },
+    {
+     "w": "ella…",
+     "start": 3.462,
+     "end": 3.706
+    },
+    {
+     "w": "justo",
+     "start": 3.706,
+     "end": 4.055
+    },
+    {
+     "w": "eso",
+     "start": 4.055,
+     "end": 4.299
+    },
+    {
+     "w": "le",
+     "start": 4.299,
+     "end": 4.489
+    },
+    {
+     "w": "encantó.",
+     "start": 4.489,
+     "end": 4.998
+    }
+   ]
+  },
+  {
+   "id": "barrio",
+   "text": "En el Pacífico, donde la música sale de cada ventana, a ella la llamaban la muñequita.",
+   "start": 5.298,
+   "end": 10.051,
+   "words": [
+    {
+     "w": "En",
+     "start": 5.298,
+     "end": 5.469
+    },
+    {
+     "w": "el",
+     "start": 5.469,
+     "end": 5.64
+    },
+    {
+     "w": "Pacífico,",
+     "start": 5.64,
+     "end": 6.097
+    },
+    {
+     "w": "donde",
+     "start": 6.097,
+     "end": 6.411
+    },
+    {
+     "w": "la",
+     "start": 6.411,
+     "end": 6.583
+    },
+    {
+     "w": "música",
+     "start": 6.583,
+     "end": 6.944
+    },
+    {
+     "w": "sale",
+     "start": 6.944,
+     "end": 7.211
+    },
+    {
+     "w": "de",
+     "start": 7.211,
+     "end": 7.382
+    },
+    {
+     "w": "cada",
+     "start": 7.382,
+     "end": 7.648
+    },
+    {
+     "w": "ventana,",
+     "start": 7.648,
+     "end": 8.058
+    },
+    {
+     "w": "a",
+     "start": 8.378,
+     "end": 8.507
+    },
+    {
+     "w": "ella",
+     "start": 8.507,
+     "end": 8.736
+    },
+    {
+     "w": "la",
+     "start": 8.736,
+     "end": 8.916
+    },
+    {
+     "w": "llamaban",
+     "start": 8.916,
+     "end": 9.344
+    },
+    {
+     "w": "la",
+     "start": 9.344,
+     "end": 9.523
+    },
+    {
+     "w": "muñequita.",
+     "start": 9.523,
+     "end": 10.051
+    }
+   ]
+  },
+  {
+   "id": "brillo",
+   "text": "Desde niña le gustaba lo que brilla, y los muchachos buenos le parecían aburridos.",
+   "start": 10.351,
+   "end": 14.972,
+   "words": [
+    {
+     "w": "Desde",
+     "start": 10.351,
+     "end": 10.666
+    },
+    {
+     "w": "niña",
+     "start": 10.666,
+     "end": 10.932
+    },
+    {
+     "w": "le",
+     "start": 10.932,
+     "end": 11.104
+    },
+    {
+     "w": "gustaba",
+     "start": 11.104,
+     "end": 11.514
+    },
+    {
+     "w": "lo",
+     "start": 11.514,
+     "end": 11.685
+    },
+    {
+     "w": "que",
+     "start": 11.685,
+     "end": 11.857
+    },
+    {
+     "w": "brilla,",
+     "start": 11.857,
+     "end": 12.171
+    },
+    {
+     "w": "y",
+     "start": 12.441,
+     "end": 12.523
+    },
+    {
+     "w": "los",
+     "start": 12.523,
+     "end": 12.76
+    },
+    {
+     "w": "muchachos",
+     "start": 12.76,
+     "end": 13.305
+    },
+    {
+     "w": "buenos",
+     "start": 13.305,
+     "end": 13.696
+    },
+    {
+     "w": "le",
+     "start": 13.696,
+     "end": 13.881
+    },
+    {
+     "w": "parecían",
+     "start": 13.881,
+     "end": 14.427
+    },
+    {
+     "w": "aburridos.",
+     "start": 14.427,
+     "end": 14.972
+    }
+   ]
+  },
+  {
+   "id": "llega",
+   "text": "Él llegó a la fiesta en moto, con cadena de oro, sonrisa de dueño del mundo y fama de malo.",
+   "start": 15.322,
+   "end": 20.314,
+   "words": [
+    {
+     "w": "Él",
+     "start": 15.322,
+     "end": 15.467
+    },
+    {
+     "w": "llegó",
+     "start": 15.467,
+     "end": 15.693
+    },
+    {
+     "w": "a",
+     "start": 15.693,
+     "end": 15.798
+    },
+    {
+     "w": "la",
+     "start": 15.798,
+     "end": 15.944
+    },
+    {
+     "w": "fiesta",
+     "start": 15.944,
+     "end": 16.25
+    },
+    {
+     "w": "en",
+     "start": 16.25,
+     "end": 16.396
+    },
+    {
+     "w": "moto,",
+     "start": 16.396,
+     "end": 16.622
+    },
+    {
+     "w": "con",
+     "start": 16.842,
+     "end": 17.052
+    },
+    {
+     "w": "cadena",
+     "start": 17.052,
+     "end": 17.398
+    },
+    {
+     "w": "de",
+     "start": 17.398,
+     "end": 17.562
+    },
+    {
+     "w": "oro,",
+     "start": 17.562,
+     "end": 17.772
+    },
+    {
+     "w": "sonrisa",
+     "start": 17.972,
+     "end": 18.406
+    },
+    {
+     "w": "de",
+     "start": 18.406,
+     "end": 18.588
+    },
+    {
+     "w": "dueño",
+     "start": 18.588,
+     "end": 18.921
+    },
+    {
+     "w": "del",
+     "start": 18.921,
+     "end": 19.153
+    },
+    {
+     "w": "mundo",
+     "start": 19.153,
+     "end": 19.486
+    },
+    {
+     "w": "y",
+     "start": 19.486,
+     "end": 19.567
+    },
+    {
+     "w": "fama",
+     "start": 19.567,
+     "end": 19.85
+    },
+    {
+     "w": "de",
+     "start": 19.85,
+     "end": 20.032
+    },
+    {
+     "w": "malo.",
+     "start": 20.032,
+     "end": 20.314
+    }
+   ]
+  },
+  {
+   "id": "baile",
+   "text": "Bailaron hasta que salió el sol. Cada regalo brillaba… y cada regalo la amarraba un poquito más.",
+   "start": 20.614,
+   "end": 26.043,
+   "words": [
+    {
+     "w": "Bailaron",
+     "start": 20.614,
+     "end": 21.092
+    },
+    {
+     "w": "hasta",
+     "start": 21.092,
+     "end": 21.37
+    },
+    {
+     "w": "que",
+     "start": 21.37,
+     "end": 21.549
+    },
+    {
+     "w": "salió",
+     "start": 21.549,
+     "end": 21.877
+    },
+    {
+     "w": "el",
+     "start": 21.877,
+     "end": 22.056
+    },
+    {
+     "w": "sol.",
+     "start": 22.056,
+     "end": 22.284
+    },
+    {
+     "w": "Cada",
+     "start": 22.694,
+     "end": 22.98
+    },
+    {
+     "w": "regalo",
+     "start": 22.98,
+     "end": 23.368
+    },
+    {
+     "w": "brillaba…",
+     "start": 23.368,
+     "end": 23.807
+    },
+    {
+     "w": "y",
+     "start": 23.807,
+     "end": 23.889
+    },
+    {
+     "w": "cada",
+     "start": 23.889,
+     "end": 24.175
+    },
+    {
+     "w": "regalo",
+     "start": 24.175,
+     "end": 24.562
+    },
+    {
+     "w": "la",
+     "start": 24.562,
+     "end": 24.746
+    },
+    {
+     "w": "amarraba",
+     "start": 24.746,
+     "end": 25.236
+    },
+    {
+     "w": "un",
+     "start": 25.236,
+     "end": 25.42
+    },
+    {
+     "w": "poquito",
+     "start": 25.42,
+     "end": 25.808
+    },
+    {
+     "w": "más.",
+     "start": 25.808,
+     "end": 26.043
+    }
+   ]
+  },
+  {
+   "id": "costuras",
+   "text": "Pero el malo también juega con el corazón: mensajes de madrugada, chats en visto, llamadas que se cortan.",
+   "start": 26.443,
+   "end": 32.162,
+   "words": [
+    {
+     "w": "Pero",
+     "start": 26.443,
+     "end": 26.683
+    },
+    {
+     "w": "el",
+     "start": 26.683,
+     "end": 26.837
+    },
+    {
+     "w": "malo",
+     "start": 26.837,
+     "end": 27.077
+    },
+    {
+     "w": "también",
+     "start": 27.077,
+     "end": 27.446
+    },
+    {
+     "w": "juega",
+     "start": 27.446,
+     "end": 27.729
+    },
+    {
+     "w": "con",
+     "start": 27.729,
+     "end": 27.927
+    },
+    {
+     "w": "el",
+     "start": 27.927,
+     "end": 28.081
+    },
+    {
+     "w": "corazón:",
+     "start": 28.081,
+     "end": 28.493
+    },
+    {
+     "w": "mensajes",
+     "start": 28.823,
+     "end": 29.264
+    },
+    {
+     "w": "de",
+     "start": 29.264,
+     "end": 29.429
+    },
+    {
+     "w": "madrugada,",
+     "start": 29.429,
+     "end": 29.963
+    },
+    {
+     "w": "chats",
+     "start": 30.093,
+     "end": 30.432
+    },
+    {
+     "w": "en",
+     "start": 30.432,
+     "end": 30.618
+    },
+    {
+     "w": "visto,",
+     "start": 30.618,
+     "end": 30.957
+    },
+    {
+     "w": "llamadas",
+     "start": 30.957,
+     "end": 31.4
+    },
+    {
+     "w": "que",
+     "start": 31.4,
+     "end": 31.585
+    },
+    {
+     "w": "se",
+     "start": 31.585,
+     "end": 31.771
+    },
+    {
+     "w": "cortan.",
+     "start": 31.771,
+     "end": 32.162
+    }
+   ]
+  },
+  {
+   "id": "live",
+   "text": "Hasta que una noche, en el live del barrio, lo vio sonriendo con otra.",
+   "start": 32.462,
+   "end": 36.215,
+   "words": [
+    {
+     "w": "Hasta",
+     "start": 32.462,
+     "end": 32.733
+    },
+    {
+     "w": "que",
+     "start": 32.733,
+     "end": 32.907
+    },
+    {
+     "w": "una",
+     "start": 32.907,
+     "end": 33.13
+    },
+    {
+     "w": "noche,",
+     "start": 33.13,
+     "end": 33.45
+    },
+    {
+     "w": "en",
+     "start": 33.45,
+     "end": 33.624
+    },
+    {
+     "w": "el",
+     "start": 33.624,
+     "end": 33.798
+    },
+    {
+     "w": "live",
+     "start": 33.798,
+     "end": 34.069
+    },
+    {
+     "w": "del",
+     "start": 34.069,
+     "end": 34.292
+    },
+    {
+     "w": "barrio,",
+     "start": 34.292,
+     "end": 34.612
+    },
+    {
+     "w": "lo",
+     "start": 34.802,
+     "end": 34.971
+    },
+    {
+     "w": "vio",
+     "start": 34.971,
+     "end": 35.188
+    },
+    {
+     "w": "sonriendo",
+     "start": 35.188,
+     "end": 35.735
+    },
+    {
+     "w": "con",
+     "start": 35.735,
+     "end": 35.952
+    },
+    {
+     "w": "otra.",
+     "start": 35.952,
+     "end": 36.215
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "text": "Ahí entendió lo que cuesta el peligro: los regalos brillan, pero no abrazan.",
+   "start": 36.665,
+   "end": 40.889,
+   "words": [
+    {
+     "w": "Ahí",
+     "start": 36.665,
+     "end": 36.83
+    },
+    {
+     "w": "entendió",
+     "start": 36.83,
+     "end": 37.313
+    },
+    {
+     "w": "lo",
+     "start": 37.313,
+     "end": 37.478
+    },
+    {
+     "w": "que",
+     "start": 37.478,
+     "end": 37.642
+    },
+    {
+     "w": "cuesta",
+     "start": 37.642,
+     "end": 37.989
+    },
+    {
+     "w": "el",
+     "start": 37.989,
+     "end": 38.153
+    },
+    {
+     "w": "peligro:",
+     "start": 38.153,
+     "end": 38.545
+    },
+    {
+     "w": "los",
+     "start": 38.825,
+     "end": 39.071
+    },
+    {
+     "w": "regalos",
+     "start": 39.071,
+     "end": 39.531
+    },
+    {
+     "w": "brillan,",
+     "start": 39.531,
+     "end": 39.937
+    },
+    {
+     "w": "pero",
+     "start": 39.937,
+     "end": 40.237
+    },
+    {
+     "w": "no",
+     "start": 40.237,
+     "end": 40.429
+    },
+    {
+     "w": "abrazan.",
+     "start": 40.429,
+     "end": 40.889
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "text": "Esa tarde se fue frente al mar y dejó de ser la muñequita de alguien. Detrás, el barrio siguió bailando.",
+   "start": 41.289,
+   "end": 47.012,
+   "words": [
+    {
+     "w": "Esa",
+     "start": 41.289,
+     "end": 41.544
+    },
+    {
+     "w": "tarde",
+     "start": 41.544,
+     "end": 41.911
+    },
+    {
+     "w": "se",
+     "start": 41.911,
+     "end": 42.111
+    },
+    {
+     "w": "fue",
+     "start": 42.111,
+     "end": 42.366
+    },
+    {
+     "w": "frente",
+     "start": 42.366,
+     "end": 42.788
+    },
+    {
+     "w": "al",
+     "start": 42.788,
+     "end": 42.988
+    },
+    {
+     "w": "mar",
+     "start": 42.988,
+     "end": 43.244
+    },
+    {
+     "w": "y",
+     "start": 43.244,
+     "end": 43.332
+    },
+    {
+     "w": "dejó",
+     "start": 43.332,
+     "end": 43.643
+    },
+    {
+     "w": "de",
+     "start": 43.643,
+     "end": 43.843
+    },
+    {
+     "w": "ser",
+     "start": 43.843,
+     "end": 44.099
+    },
+    {
+     "w": "la",
+     "start": 44.099,
+     "end": 44.299
+    },
+    {
+     "w": "muñequita",
+     "start": 44.299,
+     "end": 44.887
+    },
+    {
+     "w": "de",
+     "start": 44.887,
+     "end": 45.087
+    },
+    {
+     "w": "alguien.",
+     "start": 45.087,
+     "end": 45.509
+    },
+    {
+     "w": "Detrás,",
+     "start": 45.629,
+     "end": 45.938
+    },
+    {
+     "w": "el",
+     "start": 45.938,
+     "end": 46.085
+    },
+    {
+     "w": "barrio",
+     "start": 46.085,
+     "end": 46.353
+    },
+    {
+     "w": "siguió",
+     "start": 46.353,
+     "end": 46.622
+    },
+    {
+     "w": "bailando.",
+     "start": 46.622,
+     "end": 47.012
+    }
+   ]
+  },
+  {
+   "id": "moraleja",
+   "text": "Porque el peligro se ve bonito… hasta que toca pagarlo.",
+   "start": 47.412,
+   "end": 50.342,
+   "words": [
+    {
+     "w": "Porque",
+     "start": 47.412,
+     "end": 47.715
+    },
+    {
+     "w": "el",
+     "start": 47.715,
+     "end": 47.88
+    },
+    {
+     "w": "peligro",
+     "start": 47.88,
+     "end": 48.274
+    },
+    {
+     "w": "se",
+     "start": 48.274,
+     "end": 48.439
+    },
+    {
+     "w": "ve",
+     "start": 48.439,
+     "end": 48.604
+    },
+    {
+     "w": "bonito…",
+     "start": 48.604,
+     "end": 48.952
+    },
+    {
+     "w": "hasta",
+     "start": 49.102,
+     "end": 49.399
+    },
+    {
+     "w": "que",
+     "start": 49.399,
+     "end": 49.589
+    },
+    {
+     "w": "toca",
+     "start": 49.589,
+     "end": 49.886
+    },
+    {
+     "w": "pagarlo.",
+     "start": 49.886,
+     "end": 50.342
+    }
+   ]
+  },
+  {
+   "id": "live2",
+   "text": "¿Qué canción quieres que cuente después? Entra a mi live y déjala en los comentarios.",
+   "start": 50.792,
+   "end": 55.265,
+   "words": [
+    {
+     "w": "¿Qué",
+     "start": 50.792,
+     "end": 50.959
+    },
+    {
+     "w": "canción",
+     "start": 50.959,
+     "end": 51.359
+    },
+    {
+     "w": "quieres",
+     "start": 51.359,
+     "end": 51.712
+    },
+    {
+     "w": "que",
+     "start": 51.712,
+     "end": 51.879
+    },
+    {
+     "w": "cuente",
+     "start": 51.879,
+     "end": 52.232
+    },
+    {
+     "w": "después?",
+     "start": 52.232,
+     "end": 52.632
+    },
+    {
+     "w": "Entra",
+     "start": 52.902,
+     "end": 53.217
+    },
+    {
+     "w": "a",
+     "start": 53.217,
+     "end": 53.342
+    },
+    {
+     "w": "mi",
+     "start": 53.342,
+     "end": 53.514
+    },
+    {
+     "w": "live",
+     "start": 53.514,
+     "end": 53.782
+    },
+    {
+     "w": "y",
+     "start": 53.782,
+     "end": 53.859
+    },
+    {
+     "w": "déjala",
+     "start": 53.859,
+     "end": 54.222
+    },
+    {
+     "w": "en",
+     "start": 54.222,
+     "end": 54.394
+    },
+    {
+     "w": "los",
+     "start": 54.394,
+     "end": 54.615
+    },
+    {
+     "w": "comentarios.",
+     "start": 54.615,
+     "end": 55.265
+    }
+   ]
+  }
+ ],
+ "voiceEnd": 55.265
+}

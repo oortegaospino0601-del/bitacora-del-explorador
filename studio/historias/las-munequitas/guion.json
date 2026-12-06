@@ -1,0 +1,63 @@
+{
+ "slug": "las-munequitas",
+ "song": "Las Muñequitas",
+ "artists": "Mr Plata & El Americano 4KT",
+ "sentences": [
+  {
+   "id": "hook",
+   "text": "Todo el barrio le advirtió que ese muchacho era peligro. Y a ella… justo eso le encantó.",
+   "gap": 0.3
+  },
+  {
+   "id": "barrio",
+   "text": "En el Pacífico, donde la música sale de cada ventana, a ella la llamaban la muñequita.",
+   "gap": 0.3
+  },
+  {
+   "id": "brillo",
+   "text": "Desde niña le gustaba lo que brilla, y los muchachos buenos le parecían aburridos.",
+   "gap": 0.35
+  },
+  {
+   "id": "llega",
+   "text": "Él llegó a la fiesta en moto, con cadena de oro, sonrisa de dueño del mundo y fama de malo.",
+   "gap": 0.3
+  },
+  {
+   "id": "baile",
+   "text": "Bailaron hasta que salió el sol. Cada regalo brillaba… y cada regalo la amarraba un poquito más.",
+   "gap": 0.4
+  },
+  {
+   "id": "costuras",
+   "text": "Pero el malo también juega con el corazón: mensajes de madrugada, chats en visto, llamadas que se cortan.",
+   "gap": 0.3
+  },
+  {
+   "id": "live",
+   "text": "Hasta que una noche, en el live del barrio, lo vio sonriendo con otra.",
+   "gap": 0.45,
+   "tts": "Hasta que una noche, en el láiv del barrio, lo vio sonriendo con otra."
+  },
+  {
+   "id": "precio",
+   "text": "Ahí entendió lo que cuesta el peligro: los regalos brillan, pero no abrazan.",
+   "gap": 0.4
+  },
+  {
+   "id": "mar",
+   "text": "Esa tarde se fue frente al mar y dejó de ser la muñequita de alguien. Detrás, el barrio siguió bailando.",
+   "gap": 0.4
+  },
+  {
+   "id": "moraleja",
+   "text": "Porque el peligro se ve bonito… hasta que toca pagarlo.",
+   "gap": 0.45
+  },
+  {
+   "id": "live2",
+   "text": "¿Qué canción quieres que cuente después? Entra a mi live y déjala en los comentarios.",
+   "tts": "¿Qué canción quieres que cuente después? Entra a mi láiv y déjala en los comentarios."
+  }
+ ]
+}
