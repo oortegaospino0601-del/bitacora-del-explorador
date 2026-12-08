@@ -30,8 +30,8 @@ const Cta: React.FC<{t: number}> = ({t}) => {
   if (t < t0 - 0.1) return null;
   const words = ['¿Qué', 'canción', 'cuento', 'después?'];
   const sub = tw(t, t1 - 0.1, t1 + 0.4, 0, 1, EOUT);
-  const draw = tw(t, t0 + 0.2, t0 + 0.95, 0, 1, EIO);
-  const head = tw(t, t0 + 0.85, t0 + 1.1, 0, 1, EOUT);
+  const draw = tw(t, t0 + 0.45, t0 + 1.15, 0, 1, EIO);
+  const head = tw(t, t0 + 1.05, t0 + 1.3, 0, 1, EOUT);
   const bob = Math.sin((t - t0) * 4.2) * 10 * head;
   return (
     <AbsoluteFill style={{pointerEvents: 'none'}}>
@@ -60,7 +60,7 @@ const Cta: React.FC<{t: number}> = ({t}) => {
                 display: 'inline-block',
                 marginRight: 22,
                 opacity: p,
-                transform: `translateY(${(1 - p) * 40}px) rotate(${(1 - p) * -4}deg)`,
+                transform: `translateY(${(1 - p) * 40 + Math.sin(t * 2.2 + i * 0.9) * 5 * p}px) rotate(${(1 - p) * -4}deg)`,
                 filter: p < 1 ? `blur(${(1 - p) * 8}px)` : undefined,
                 color: i >= 2 ? '#FFC15E' : undefined,
               }}
@@ -113,7 +113,19 @@ const Cta: React.FC<{t: number}> = ({t}) => {
             strokeDasharray={1}
             strokeDashoffset={1 - draw}
           />
-          <g transform={`translate(168 1712) rotate(${-20 + 180}) scale(${head})`}>
+          {/* destello que recorre la flecha hacia el botón */}
+          <path
+            d="M 330 1040 C 300 1300, 250 1520, 168 1712"
+            stroke="#FFF6DC"
+            strokeWidth={8}
+            fill="none"
+            strokeLinecap="round"
+            pathLength={1}
+            strokeDasharray="0.12 0.88"
+            strokeDashoffset={-(((t - t0) * 0.7) % 1) + 0.12}
+            opacity={head * 0.9}
+          />
+          <g transform={`translate(168 1712) rotate(${-20 + 180}) scale(${head * (1 + 0.08 * Math.sin((t - t0) * 4.2))})`}>
             <path d="M 0 0 L -34 -62 L 0 -44 L 34 -62 Z" fill="#FFC15E" transform="rotate(180) translate(0 -8)" />
           </g>
         </g>

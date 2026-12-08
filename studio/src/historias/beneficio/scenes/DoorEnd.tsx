@@ -30,27 +30,27 @@ export const DoorEnd: React.FC<{t: number}> = ({t}) => {
   const light = tw(t, tLuz, tLuz + 0.35, 0, 1, EOUT) * (t < tLuz + 0.12 ? 0.6 + 0.4 * Math.sin(t * 60) : 1);
   const open = tw(t, tLuz + 0.85, tLuz + 1.9, 0, 0.42, EIO);
   const shake = (k1 + k2) * 4;
-  const crane = tw(t, tCta - 0.3, tCta + 2.2, 0, 1, EIO);
+  const crane = tw(t, tCta - 0.9, tCta + 1.6, 0, 1, EIO);
   const cam: Cam = {
     x: keys(t, [
       [t0 - 0.2, 1230],
       [t0 + 1.2, 1370],
       [tLuz, 1390],
-      [tCta - 0.3, 1420],
-    ]) + Math.sin(t * 50) * shake - crane * 60,
+      [tCta - 0.9, 1420],
+    ]) + Math.sin(t * 50) * shake - crane * 60 + crane * sway(t * 0.45, 3) * 22,
     y: keys(t, [
       [t0 - 0.2, 110],
       [tToco, 60],
       [tLuz + 1, 50],
-      [tCta - 0.3, 40],
+      [tCta - 0.9, 40],
     ]) + Math.cos(t * 43) * shake - crane * 330,
     z: keys(t, [
       [t0 - 0.2, 1.7],
       [tToco, 2.15],
       [tLuz, 2.1],
       [tLuz + 1.8, 2.3],
-      [tCta - 0.3, 2.36],
-    ]) - crane * 1.06,
+      [tCta - 0.9, 2.36],
+    ]) - crane * 1.06 + tw(t, tCta + 1.6, tCta + 9, 0, 0.16, EIO),
     r: sway(t * 0.4, 8) * 0.4,
   };
   const gap = DOOR_W * (1 - Math.cos((open * 78 * Math.PI) / 180));
@@ -158,10 +158,10 @@ export const DoorEnd: React.FC<{t: number}> = ({t}) => {
           return <circle key={i} cx={DOOR_X - 70 + Math.cos(a) * (30 + i * 8)} cy={GROUND - 350 + Math.sin(a * 1.3) * (20 + i * 6)} r={2.4} fill="#FFF1D0" opacity={0.8} />;
         })}
         {/* luciérnagas/polvo cálido al final */}
-        {Array.from({length: 24}).map((_, i) => {
-          const x = 1700 + random(`dfx${i}`) * 700 + Math.sin(t * 0.8 + i) * 30;
-          const y = GROUND - 600 + random(`dfy${i}`) * 650 - ((t * 12 + i * 30) % 200);
-          return <circle key={i} cx={x} cy={y} r={2 + random(`dfr${i}`) * 2} fill="#FFE2A8" opacity={(0.2 + 0.6 * Math.abs(Math.sin(t * 1.5 + i))) * light} />;
+        {Array.from({length: 46}).map((_, i) => {
+          const x = 1350 + random(`dfx${i}`) * 1250 + Math.sin(t * 0.8 + i) * 40;
+          const y = GROUND - 900 + random(`dfy${i}`) * 950 - ((t * 16 + i * 30) % 260);
+          return <circle key={i} cx={x} cy={y} r={2.2 + random(`dfr${i}`) * 2.6} fill="#FFE2A8" opacity={(0.2 + 0.7 * Math.abs(Math.sin(t * 1.5 + i))) * light} style={{filter: 'drop-shadow(0 0 4px #FFC56B)'}} />;
         })}
       </WL>
       <WL cam={cam} d={1.5} blur={16}>
