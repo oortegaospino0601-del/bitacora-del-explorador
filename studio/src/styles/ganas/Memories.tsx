@@ -427,15 +427,11 @@ export const Piense: React.FC<{t: number; start: number; dur: number; llame: num
       {/* el deseo: una llamada violeta flotando entre él y nosotros */}
       <Layer cam={{...cam, r: 0}} depth={1.4}>
         <Svg>
-          <Glow id="wish" cx={540} cy={820} r={420} color={CALL.piense} o={0.45 * want * pulse} />
+          <Glow id="wish" cx={562} cy={1031} r={460} color={CALL.piense} o={0.4 * want * pulse} />
           {[0, 1, 2, 3].map((i) => {
             const k = ((t * 0.6 + i / 4) % 1);
-            return <circle key={i} cx={540} cy={820} r={90 + k * 330} fill="none" stroke={CALL.piense} strokeWidth={8 * (1 - k)} opacity={(1 - k) * 0.8 * want} />;
+            return <circle key={i} cx={562} cy={1031} r={140 + k * 380} fill="none" stroke={CALL.piense} strokeWidth={8 * (1 - k)} opacity={(1 - k) * 0.75 * want} />;
           })}
-          <g transform={`translate(540,820) scale(${0.9 + 0.1 * pulse})`} opacity={want}>
-            <circle r={78} fill={CALL.piense} opacity={0.35} />
-            <path d="M-30,-14 Q0,-40 30,-14" transform="rotate(-30)" stroke="#fff" strokeWidth={14} fill="none" strokeLinecap="round" />
-          </g>
           <Dust t={t} n={40} x={140} y={400} w={800} h={900} color="#d9c8ff" o={0.6} seed={5} />
         </Svg>
       </Layer>

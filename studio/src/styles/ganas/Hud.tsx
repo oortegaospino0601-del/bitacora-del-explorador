@@ -34,10 +34,9 @@ export const Player: React.FC<{t: number; total: number}> = ({t, total}) => {
           width: 776,
           height: 130,
           borderRadius: 30,
-          background: 'rgba(16, 12, 26, 0.80)',
+          background: 'rgba(16, 12, 26, 0.84)',
           border: '1.5px solid rgba(255,255,255,0.14)',
           boxShadow: '0 10px 30px rgba(0,0,0,0.35)',
-          backdropFilter: 'blur(6px)',
         }}
       />
       {/* carátula original: madrugada con un celular que brilla */}
