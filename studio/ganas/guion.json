@@ -1,0 +1,21 @@
+{
+  "voice": "ef_dora",
+  "speed": 1.1,
+  "lines": [
+    {"id": "hook1", "text": "Ya sabes cómo termina.", "pause": 0.25},
+    {"id": "hook2", "text": "Y aun así, quieres contestar.", "pause": 0.35},
+    {"id": "cuarto", "text": "Es de madrugada. Él no duerme. Afuera llueve, y la única luz del cuarto es la de su pantalla.", "pause": 0.3},
+    {"id": "chat", "text": "Abre su chat sin querer abrirlo… y los recuerdos llegan solos.", "pause": 0.3},
+    {"id": "antes", "text": "Antes todo era fácil: caminar bajo la lluvia, compartir la misma chaqueta, llamadas que nunca se quedaban sin contestar.", "pause": 0.3},
+    {"id": "ruptura", "text": "Hasta que dejó de serlo. Palabras que dolieron, una puerta cerrada, y un silencio que ninguno quiso romper.", "pause": 0.35},
+    {"id": "memoria", "text": "Él sabe lo que se hicieron. Lo sabe de memoria.", "pause": 0.25},
+    {"id": "escribe", "text": "Pero las ganas no tienen memoria. Escribe. Borra. Vuelve a escribir.", "pause": 0.25},
+    {"id": "otro", "text": "Del otro lado, alguien escribe… y se arrepiente.", "pause": 0.3},
+    {"id": "live", "text": "La ve en vivo, de lejos, rodeada de corazones que no son suyos.", "pause": 0.3},
+    {"id": "piense", "text": "Él solo quiere que ella piense en él. Que sea ella la que llame.", "pause": 0.25},
+    {"id": "dedo", "text": "Su dedo se queda encima de llamar. Porque eso son las ganas: volver, aunque ya sepas cómo termina.", "pause": 0.35},
+    {"id": "vibra", "text": "Deja el celular bocabajo. Apaga la luz… y vibra.", "pause": 0.2},
+    {"id": "sera", "text": "¿Será ella?", "pause": 0.4},
+    {"id": "cta", "text": "¿Tú contestarías? Entra a mi LIVE, aquí abajo a la izquierda, y comenta qué canción quieres que cuente después.", "tts": "¿Tú contestarías? Entra a mi láiv, aquí abajo a la izquierda, y comenta qué canción quieres que cuente después.", "pause": 0.5}
+  ]
+}

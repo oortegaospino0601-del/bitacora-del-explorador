@@ -1,0 +1,1025 @@
+{
+ "total": 57.452,
+ "lines": [
+  {
+   "id": "hook1",
+   "text": "Ya sabes cómo termina.",
+   "start": 0.08,
+   "end": 1.464,
+   "words": [
+    {
+     "w": "Ya",
+     "start": 0.08,
+     "end": 0.281
+    },
+    {
+     "w": "sabes",
+     "start": 0.281,
+     "end": 0.616
+    },
+    {
+     "w": "cómo",
+     "start": 0.616,
+     "end": 0.906
+    },
+    {
+     "w": "termina.",
+     "start": 0.906,
+     "end": 1.464
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "text": "Y aun así, quieres contestar.",
+   "start": 1.714,
+   "end": 3.362,
+   "words": [
+    {
+     "w": "Y",
+     "start": 1.714,
+     "end": 1.852
+    },
+    {
+     "w": "aun",
+     "start": 1.852,
+     "end": 2.071
+    },
+    {
+     "w": "así,",
+     "start": 2.071,
+     "end": 2.408
+    },
+    {
+     "w": "quieres",
+     "start": 2.408,
+     "end": 2.786
+    },
+    {
+     "w": "contestar.",
+     "start": 2.786,
+     "end": 3.362
+    }
+   ]
+  },
+  {
+   "id": "cuarto",
+   "text": "Es de madrugada. Él no duerme. Afuera llueve, y la única luz del cuarto es la de su pantalla.",
+   "start": 3.712,
+   "end": 8.576,
+   "words": [
+    {
+     "w": "Es",
+     "start": 3.712,
+     "end": 3.879
+    },
+    {
+     "w": "de",
+     "start": 3.879,
+     "end": 4.047
+    },
+    {
+     "w": "madrugada.",
+     "start": 4.047,
+     "end": 4.588
+    },
+    {
+     "w": "Él",
+     "start": 4.588,
+     "end": 4.755
+    },
+    {
+     "w": "no",
+     "start": 4.755,
+     "end": 4.923
+    },
+    {
+     "w": "duerme.",
+     "start": 4.923,
+     "end": 5.352
+    },
+    {
+     "w": "Afuera",
+     "start": 5.352,
+     "end": 5.669
+    },
+    {
+     "w": "llueve,",
+     "start": 5.669,
+     "end": 6.097
+    },
+    {
+     "w": "y",
+     "start": 6.097,
+     "end": 6.228
+    },
+    {
+     "w": "la",
+     "start": 6.228,
+     "end": 6.395
+    },
+    {
+     "w": "única",
+     "start": 6.395,
+     "end": 6.675
+    },
+    {
+     "w": "luz",
+     "start": 6.675,
+     "end": 6.88
+    },
+    {
+     "w": "del",
+     "start": 6.88,
+     "end": 7.085
+    },
+    {
+     "w": "cuarto",
+     "start": 7.085,
+     "end": 7.402
+    },
+    {
+     "w": "es",
+     "start": 7.402,
+     "end": 7.57
+    },
+    {
+     "w": "la",
+     "start": 7.57,
+     "end": 7.737
+    },
+    {
+     "w": "de",
+     "start": 7.737,
+     "end": 7.905
+    },
+    {
+     "w": "su",
+     "start": 7.905,
+     "end": 8.073
+    },
+    {
+     "w": "pantalla.",
+     "start": 8.073,
+     "end": 8.576
+    }
+   ]
+  },
+  {
+   "id": "chat",
+   "text": "Abre su chat sin querer abrirlo… y los recuerdos llegan solos.",
+   "start": 8.876,
+   "end": 12.136,
+   "words": [
+    {
+     "w": "Abre",
+     "start": 8.876,
+     "end": 9.13
+    },
+    {
+     "w": "su",
+     "start": 9.13,
+     "end": 9.306
+    },
+    {
+     "w": "chat",
+     "start": 9.306,
+     "end": 9.559
+    },
+    {
+     "w": "sin",
+     "start": 9.559,
+     "end": 9.774
+    },
+    {
+     "w": "querer",
+     "start": 9.774,
+     "end": 10.106
+    },
+    {
+     "w": "abrirlo…",
+     "start": 10.106,
+     "end": 10.594
+    },
+    {
+     "w": "y",
+     "start": 10.594,
+     "end": 10.731
+    },
+    {
+     "w": "los",
+     "start": 10.731,
+     "end": 10.945
+    },
+    {
+     "w": "recuerdos",
+     "start": 10.945,
+     "end": 11.395
+    },
+    {
+     "w": "llegan",
+     "start": 11.395,
+     "end": 11.726
+    },
+    {
+     "w": "solos.",
+     "start": 11.726,
+     "end": 12.136
+    }
+   ]
+  },
+  {
+   "id": "antes",
+   "text": "Antes todo era fácil: caminar bajo la lluvia, compartir la misma chaqueta, llamadas que nunca se quedaban sin contestar.",
+   "start": 12.436,
+   "end": 18.972,
+   "words": [
+    {
+     "w": "Antes",
+     "start": 12.436,
+     "end": 12.748
+    },
+    {
+     "w": "todo",
+     "start": 12.748,
+     "end": 13.017
+    },
+    {
+     "w": "era",
+     "start": 13.017,
+     "end": 13.245
+    },
+    {
+     "w": "fácil:",
+     "start": 13.245,
+     "end": 13.681
+    },
+    {
+     "w": "caminar",
+     "start": 13.681,
+     "end": 14.075
+    },
+    {
+     "w": "bajo",
+     "start": 14.075,
+     "end": 14.345
+    },
+    {
+     "w": "la",
+     "start": 14.345,
+     "end": 14.532
+    },
+    {
+     "w": "lluvia,",
+     "start": 14.532,
+     "end": 15.009
+    },
+    {
+     "w": "compartir",
+     "start": 15.009,
+     "end": 15.486
+    },
+    {
+     "w": "la",
+     "start": 15.486,
+     "end": 15.673
+    },
+    {
+     "w": "misma",
+     "start": 15.673,
+     "end": 15.984
+    },
+    {
+     "w": "chaqueta,",
+     "start": 15.984,
+     "end": 16.544
+    },
+    {
+     "w": "llamadas",
+     "start": 16.544,
+     "end": 16.98
+    },
+    {
+     "w": "que",
+     "start": 16.98,
+     "end": 17.208
+    },
+    {
+     "w": "nunca",
+     "start": 17.208,
+     "end": 17.519
+    },
+    {
+     "w": "se",
+     "start": 17.519,
+     "end": 17.706
+    },
+    {
+     "w": "quedaban",
+     "start": 17.706,
+     "end": 18.142
+    },
+    {
+     "w": "sin",
+     "start": 18.142,
+     "end": 18.37
+    },
+    {
+     "w": "contestar.",
+     "start": 18.37,
+     "end": 18.972
+    }
+   ]
+  },
+  {
+   "id": "ruptura",
+   "text": "Hasta que dejó de serlo. Palabras que dolieron, una puerta cerrada, y un silencio que ninguno quiso romper.",
+   "start": 19.272,
+   "end": 24.881,
+   "words": [
+    {
+     "w": "Hasta",
+     "start": 19.272,
+     "end": 19.566
+    },
+    {
+     "w": "que",
+     "start": 19.566,
+     "end": 19.781
+    },
+    {
+     "w": "dejó",
+     "start": 19.781,
+     "end": 20.036
+    },
+    {
+     "w": "de",
+     "start": 20.036,
+     "end": 20.213
+    },
+    {
+     "w": "serlo.",
+     "start": 20.213,
+     "end": 20.625
+    },
+    {
+     "w": "Palabras",
+     "start": 20.625,
+     "end": 21.037
+    },
+    {
+     "w": "que",
+     "start": 21.037,
+     "end": 21.252
+    },
+    {
+     "w": "dolieron,",
+     "start": 21.252,
+     "end": 21.782
+    },
+    {
+     "w": "una",
+     "start": 21.782,
+     "end": 21.998
+    },
+    {
+     "w": "puerta",
+     "start": 21.998,
+     "end": 22.331
+    },
+    {
+     "w": "cerrada,",
+     "start": 22.331,
+     "end": 22.821
+    },
+    {
+     "w": "y",
+     "start": 22.821,
+     "end": 22.959
+    },
+    {
+     "w": "un",
+     "start": 22.959,
+     "end": 23.135
+    },
+    {
+     "w": "silencio",
+     "start": 23.135,
+     "end": 23.547
+    },
+    {
+     "w": "que",
+     "start": 23.547,
+     "end": 23.763
+    },
+    {
+     "w": "ninguno",
+     "start": 23.763,
+     "end": 24.135
+    },
+    {
+     "w": "quiso",
+     "start": 24.135,
+     "end": 24.429
+    },
+    {
+     "w": "romper.",
+     "start": 24.429,
+     "end": 24.881
+    }
+   ]
+  },
+  {
+   "id": "memoria",
+   "text": "Él sabe lo que se hicieron. Lo sabe de memoria.",
+   "start": 25.231,
+   "end": 27.624,
+   "words": [
+    {
+     "w": "Él",
+     "start": 25.231,
+     "end": 25.391
+    },
+    {
+     "w": "sabe",
+     "start": 25.391,
+     "end": 25.624
+    },
+    {
+     "w": "lo",
+     "start": 25.624,
+     "end": 25.784
+    },
+    {
+     "w": "que",
+     "start": 25.784,
+     "end": 25.981
+    },
+    {
+     "w": "se",
+     "start": 25.981,
+     "end": 26.142
+    },
+    {
+     "w": "hicieron.",
+     "start": 26.142,
+     "end": 26.624
+    },
+    {
+     "w": "Lo",
+     "start": 26.624,
+     "end": 26.785
+    },
+    {
+     "w": "sabe",
+     "start": 26.785,
+     "end": 27.017
+    },
+    {
+     "w": "de",
+     "start": 27.017,
+     "end": 27.178
+    },
+    {
+     "w": "memoria.",
+     "start": 27.178,
+     "end": 27.624
+    }
+   ]
+  },
+  {
+   "id": "escribe",
+   "text": "Pero las ganas no tienen memoria. Escribe. Borra. Vuelve a escribir.",
+   "start": 27.874,
+   "end": 31.388,
+   "words": [
+    {
+     "w": "Pero",
+     "start": 27.874,
+     "end": 28.118
+    },
+    {
+     "w": "las",
+     "start": 28.118,
+     "end": 28.325
+    },
+    {
+     "w": "ganas",
+     "start": 28.325,
+     "end": 28.607
+    },
+    {
+     "w": "no",
+     "start": 28.607,
+     "end": 28.776
+    },
+    {
+     "w": "tienen",
+     "start": 28.776,
+     "end": 29.096
+    },
+    {
+     "w": "memoria.",
+     "start": 29.096,
+     "end": 29.565
+    },
+    {
+     "w": "Escribe.",
+     "start": 29.565,
+     "end": 30.035
+    },
+    {
+     "w": "Borra.",
+     "start": 30.035,
+     "end": 30.43
+    },
+    {
+     "w": "Vuelve",
+     "start": 30.43,
+     "end": 30.749
+    },
+    {
+     "w": "a",
+     "start": 30.749,
+     "end": 30.881
+    },
+    {
+     "w": "escribir.",
+     "start": 30.881,
+     "end": 31.388
+    }
+   ]
+  },
+  {
+   "id": "otro",
+   "text": "Del otro lado, alguien escribe… y se arrepiente.",
+   "start": 31.638,
+   "end": 34.206,
+   "words": [
+    {
+     "w": "Del",
+     "start": 31.638,
+     "end": 31.849
+    },
+    {
+     "w": "otro",
+     "start": 31.849,
+     "end": 32.098
+    },
+    {
+     "w": "lado,",
+     "start": 32.098,
+     "end": 32.462
+    },
+    {
+     "w": "alguien",
+     "start": 32.462,
+     "end": 32.826
+    },
+    {
+     "w": "escribe…",
+     "start": 32.826,
+     "end": 33.305
+    },
+    {
+     "w": "y",
+     "start": 33.305,
+     "end": 33.439
+    },
+    {
+     "w": "se",
+     "start": 33.439,
+     "end": 33.612
+    },
+    {
+     "w": "arrepiente.",
+     "start": 33.612,
+     "end": 34.206
+    }
+   ]
+  },
+  {
+   "id": "live",
+   "text": "La ve en vivo, de lejos, rodeada de corazones que no son suyos.",
+   "start": 34.506,
+   "end": 37.844,
+   "words": [
+    {
+     "w": "La",
+     "start": 34.506,
+     "end": 34.674
+    },
+    {
+     "w": "ve",
+     "start": 34.674,
+     "end": 34.842
+    },
+    {
+     "w": "en",
+     "start": 34.842,
+     "end": 35.009
+    },
+    {
+     "w": "vivo,",
+     "start": 35.009,
+     "end": 35.364
+    },
+    {
+     "w": "de",
+     "start": 35.364,
+     "end": 35.532
+    },
+    {
+     "w": "lejos,",
+     "start": 35.532,
+     "end": 35.923
+    },
+    {
+     "w": "rodeada",
+     "start": 35.923,
+     "end": 36.278
+    },
+    {
+     "w": "de",
+     "start": 36.278,
+     "end": 36.445
+    },
+    {
+     "w": "corazones",
+     "start": 36.445,
+     "end": 36.874
+    },
+    {
+     "w": "que",
+     "start": 36.874,
+     "end": 37.08
+    },
+    {
+     "w": "no",
+     "start": 37.08,
+     "end": 37.247
+    },
+    {
+     "w": "son",
+     "start": 37.247,
+     "end": 37.453
+    },
+    {
+     "w": "suyos.",
+     "start": 37.453,
+     "end": 37.844
+    }
+   ]
+  },
+  {
+   "id": "piense",
+   "text": "Él solo quiere que ella piense en él. Que sea ella la que llame.",
+   "start": 38.144,
+   "end": 41.26,
+   "words": [
+    {
+     "w": "Él",
+     "start": 38.144,
+     "end": 38.3
+    },
+    {
+     "w": "solo",
+     "start": 38.3,
+     "end": 38.525
+    },
+    {
+     "w": "quiere",
+     "start": 38.525,
+     "end": 38.819
+    },
+    {
+     "w": "que",
+     "start": 38.819,
+     "end": 39.01
+    },
+    {
+     "w": "ella",
+     "start": 39.01,
+     "end": 39.235
+    },
+    {
+     "w": "piense",
+     "start": 39.235,
+     "end": 39.529
+    },
+    {
+     "w": "en",
+     "start": 39.529,
+     "end": 39.685
+    },
+    {
+     "w": "él.",
+     "start": 39.685,
+     "end": 39.945
+    },
+    {
+     "w": "Que",
+     "start": 39.945,
+     "end": 40.135
+    },
+    {
+     "w": "sea",
+     "start": 40.135,
+     "end": 40.325
+    },
+    {
+     "w": "ella",
+     "start": 40.325,
+     "end": 40.551
+    },
+    {
+     "w": "la",
+     "start": 40.551,
+     "end": 40.706
+    },
+    {
+     "w": "que",
+     "start": 40.706,
+     "end": 40.897
+    },
+    {
+     "w": "llame.",
+     "start": 40.897,
+     "end": 41.26
+    }
+   ]
+  },
+  {
+   "id": "dedo",
+   "text": "Su dedo se queda encima de llamar. Porque eso son las ganas: volver, aunque ya sepas cómo termina.",
+   "start": 41.51,
+   "end": 46.498,
+   "words": [
+    {
+     "w": "Su",
+     "start": 41.51,
+     "end": 41.678
+    },
+    {
+     "w": "dedo",
+     "start": 41.678,
+     "end": 41.92
+    },
+    {
+     "w": "se",
+     "start": 41.92,
+     "end": 42.087
+    },
+    {
+     "w": "queda",
+     "start": 42.087,
+     "end": 42.366
+    },
+    {
+     "w": "encima",
+     "start": 42.366,
+     "end": 42.683
+    },
+    {
+     "w": "de",
+     "start": 42.683,
+     "end": 42.85
+    },
+    {
+     "w": "llamar.",
+     "start": 42.85,
+     "end": 43.278
+    },
+    {
+     "w": "Porque",
+     "start": 43.278,
+     "end": 43.595
+    },
+    {
+     "w": "eso",
+     "start": 43.595,
+     "end": 43.8
+    },
+    {
+     "w": "son",
+     "start": 43.8,
+     "end": 44.004
+    },
+    {
+     "w": "las",
+     "start": 44.004,
+     "end": 44.209
+    },
+    {
+     "w": "ganas:",
+     "start": 44.209,
+     "end": 44.6
+    },
+    {
+     "w": "volver,",
+     "start": 44.6,
+     "end": 45.028
+    },
+    {
+     "w": "aunque",
+     "start": 45.028,
+     "end": 45.344
+    },
+    {
+     "w": "ya",
+     "start": 45.344,
+     "end": 45.512
+    },
+    {
+     "w": "sepas",
+     "start": 45.512,
+     "end": 45.791
+    },
+    {
+     "w": "cómo",
+     "start": 45.791,
+     "end": 46.033
+    },
+    {
+     "w": "termina.",
+     "start": 46.033,
+     "end": 46.498
+    }
+   ]
+  },
+  {
+   "id": "vibra",
+   "text": "Deja el celular bocabajo. Apaga la luz… y vibra.",
+   "start": 46.848,
+   "end": 49.466,
+   "words": [
+    {
+     "w": "Deja",
+     "start": 46.848,
+     "end": 47.097
+    },
+    {
+     "w": "el",
+     "start": 47.097,
+     "end": 47.269
+    },
+    {
+     "w": "celular",
+     "start": 47.269,
+     "end": 47.632
+    },
+    {
+     "w": "bocabajo.",
+     "start": 47.632,
+     "end": 48.148
+    },
+    {
+     "w": "Apaga",
+     "start": 48.148,
+     "end": 48.434
+    },
+    {
+     "w": "la",
+     "start": 48.434,
+     "end": 48.606
+    },
+    {
+     "w": "luz…",
+     "start": 48.606,
+     "end": 48.931
+    },
+    {
+     "w": "y",
+     "start": 48.931,
+     "end": 49.065
+    },
+    {
+     "w": "vibra.",
+     "start": 49.065,
+     "end": 49.466
+    }
+   ]
+  },
+  {
+   "id": "sera",
+   "text": "¿Será ella?",
+   "start": 49.666,
+   "end": 50.371,
+   "words": [
+    {
+     "w": "¿Será",
+     "start": 49.666,
+     "end": 49.953
+    },
+    {
+     "w": "ella?",
+     "start": 49.953,
+     "end": 50.371
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "¿Tú contestarías? Entra a mi LIVE, aquí abajo a la izquierda, y comenta qué canción quieres que cuente después.",
+   "start": 50.771,
+   "end": 56.352,
+   "words": [
+    {
+     "w": "¿Tú",
+     "start": 50.771,
+     "end": 50.942
+    },
+    {
+     "w": "contestarías?",
+     "start": 50.942,
+     "end": 51.604
+    },
+    {
+     "w": "Entra",
+     "start": 51.604,
+     "end": 51.887
+    },
+    {
+     "w": "a",
+     "start": 51.887,
+     "end": 52.02
+    },
+    {
+     "w": "mi",
+     "start": 52.02,
+     "end": 52.19
+    },
+    {
+     "w": "LIVE,",
+     "start": 52.19,
+     "end": 52.55
+    },
+    {
+     "w": "aquí",
+     "start": 52.55,
+     "end": 52.795
+    },
+    {
+     "w": "abajo",
+     "start": 52.795,
+     "end": 53.079
+    },
+    {
+     "w": "a",
+     "start": 53.079,
+     "end": 53.212
+    },
+    {
+     "w": "la",
+     "start": 53.212,
+     "end": 53.382
+    },
+    {
+     "w": "izquierda,",
+     "start": 53.382,
+     "end": 53.931
+    },
+    {
+     "w": "y",
+     "start": 53.931,
+     "end": 54.063
+    },
+    {
+     "w": "comenta",
+     "start": 54.063,
+     "end": 54.422
+    },
+    {
+     "w": "qué",
+     "start": 54.422,
+     "end": 54.63
+    },
+    {
+     "w": "canción",
+     "start": 54.63,
+     "end": 54.99
+    },
+    {
+     "w": "quieres",
+     "start": 54.99,
+     "end": 55.349
+    },
+    {
+     "w": "que",
+     "start": 55.349,
+     "end": 55.557
+    },
+    {
+     "w": "cuente",
+     "start": 55.557,
+     "end": 55.879
+    },
+    {
+     "w": "después.",
+     "start": 55.879,
+     "end": 56.352
+    }
+   ]
+  }
+ ]
+}
