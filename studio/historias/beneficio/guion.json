@@ -1,0 +1,17 @@
+{
+  "voice": "ef_dora",
+  "speed": 1.04,
+  "sentences": [
+    {"id": "hook", "clauses": ["Sabía que no merecía otra oportunidad.", "Y aun así, fue a pedirla."]},
+    {"id": "casa", "clauses": ["Tenían una casa llena de pequeños recuerdos.", "Lo que vivían era bonito."]},
+    {"id": "falla", "clauses": ["Hasta que él falló,", "y se rompió la confianza."]},
+    {"id": "vacia", "clauses": ["La casa se quedó en silencio."]},
+    {"id": "cel", "clauses": ["Le escribía, y no había respuesta.", "Grababa audios, y los borraba.", "Nunca se atrevía a llamar."]},
+    {"id": "cartas", "clauses": ["Le escribió cartas que nunca envió.", "En todas admitía que no merecía el beneficio de la duda,", "pero se lo pedía igual,", "prometiendo que valdría la pena."]},
+    {"id": "recuerdo", "clauses": ["Porque eran felices,", "y eso no se encuentra en nadie más."]},
+    {"id": "live", "clauses": ["Una noche, en un live,", "la gente le pedía lo mismo:", "búscala."]},
+    {"id": "valor", "clauses": ["Sabía que ella no quería saber de él.", "Pero tenía que decirle que seguía pensando en ella."]},
+    {"id": "puerta", "clauses": ["Caminó hasta su puerta,", "y tocó.", "Adentro, se encendió una luz."]},
+    {"id": "cta", "clauses": ["¿Qué canción cuento después?", "Entra a mi live, aquí abajo a la izquierda,", "y pídemela en los comentarios."]}
+  ]
+}

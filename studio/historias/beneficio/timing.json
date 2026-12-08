@@ -1,0 +1,217 @@
+{
+ "total": 55.221,
+ "sentences": [
+  {
+   "id": "hook",
+   "clauses": [
+    {
+     "text": "Sabía que no merecía otra oportunidad.",
+     "start": 0.12,
+     "end": 2.488
+    },
+    {
+     "text": "Y aun así, fue a pedirla.",
+     "start": 2.708,
+     "end": 4.188
+    }
+   ],
+   "start": 0.12,
+   "end": 4.188
+  },
+  {
+   "id": "casa",
+   "clauses": [
+    {
+     "text": "Tenían una casa llena de pequeños recuerdos.",
+     "start": 4.438,
+     "end": 6.983
+    },
+    {
+     "text": "Lo que vivían era bonito.",
+     "start": 7.203,
+     "end": 8.76
+    }
+   ],
+   "start": 4.438,
+   "end": 8.76
+  },
+  {
+   "id": "falla",
+   "clauses": [
+    {
+     "text": "Hasta que él falló,",
+     "start": 9.04,
+     "end": 10.116
+    },
+    {
+     "text": "y se rompió la confianza.",
+     "start": 10.216,
+     "end": 11.797
+    }
+   ],
+   "start": 9.04,
+   "end": 11.797
+  },
+  {
+   "id": "vacia",
+   "clauses": [
+    {
+     "text": "La casa se quedó en silencio.",
+     "start": 12.247,
+     "end": 14.008
+    }
+   ],
+   "start": 12.247,
+   "end": 14.008
+  },
+  {
+   "id": "cel",
+   "clauses": [
+    {
+     "text": "Le escribía, y no había respuesta.",
+     "start": 14.358,
+     "end": 16.23
+    },
+    {
+     "text": "Grababa audios, y los borraba.",
+     "start": 16.45,
+     "end": 18.222
+    },
+    {
+     "text": "Nunca se atrevía a llamar.",
+     "start": 18.442,
+     "end": 20.018
+    }
+   ],
+   "start": 14.358,
+   "end": 20.018
+  },
+  {
+   "id": "cartas",
+   "clauses": [
+    {
+     "text": "Le escribió cartas que nunca envió.",
+     "start": 20.298,
+     "end": 22.293
+    },
+    {
+     "text": "En todas admitía que no merecía el beneficio de la duda,",
+     "start": 22.513,
+     "end": 25.581
+    },
+    {
+     "text": "pero se lo pedía igual,",
+     "start": 25.681,
+     "end": 27.028
+    },
+    {
+     "text": "prometiendo que valdría la pena.",
+     "start": 27.128,
+     "end": 28.96
+    }
+   ],
+   "start": 20.298,
+   "end": 28.96
+  },
+  {
+   "id": "recuerdo",
+   "clauses": [
+    {
+     "text": "Porque eran felices,",
+     "start": 29.24,
+     "end": 30.478
+    },
+    {
+     "text": "y eso no se encuentra en nadie más.",
+     "start": 30.578,
+     "end": 32.623
+    }
+   ],
+   "start": 29.24,
+   "end": 32.623
+  },
+  {
+   "id": "live",
+   "clauses": [
+    {
+     "text": "Una noche, en un live,",
+     "start": 32.903,
+     "end": 34.292
+    },
+    {
+     "text": "la gente le pedía lo mismo:",
+     "start": 34.392,
+     "end": 36.071
+    },
+    {
+     "text": "búscala.",
+     "start": 36.171,
+     "end": 36.859
+    }
+   ],
+   "start": 32.903,
+   "end": 36.859
+  },
+  {
+   "id": "valor",
+   "clauses": [
+    {
+     "text": "Sabía que ella no quería saber de él.",
+     "start": 37.139,
+     "end": 39.334
+    },
+    {
+     "text": "Pero tenía que decirle que seguía pensando en ella.",
+     "start": 39.554,
+     "end": 42.322
+    }
+   ],
+   "start": 37.139,
+   "end": 42.322
+  },
+  {
+   "id": "puerta",
+   "clauses": [
+    {
+     "text": "Caminó hasta su puerta,",
+     "start": 42.622,
+     "end": 44.082
+    },
+    {
+     "text": "y tocó.",
+     "start": 44.182,
+     "end": 44.857
+    },
+    {
+     "text": "Adentro, se encendió una luz.",
+     "start": 45.077,
+     "end": 46.758
+    }
+   ],
+   "start": 42.622,
+   "end": 46.758
+  },
+  {
+   "id": "cta",
+   "clauses": [
+    {
+     "text": "¿Qué canción cuento después?",
+     "start": 47.658,
+     "end": 49.295
+    },
+    {
+     "text": "Entra a mi live, aquí abajo a la izquierda,",
+     "start": 49.515,
+     "end": 51.813
+    },
+    {
+     "text": "y pídemela en los comentarios.",
+     "start": 51.913,
+     "end": 53.621
+    }
+   ],
+   "start": 47.658,
+   "end": 53.621
+  }
+ ]
+}

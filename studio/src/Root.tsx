@@ -7,6 +7,7 @@ import {ShortChat} from './styles/chat/ShortChat';
 import {ShortCrt} from './styles/crt/ShortCrt';
 import {ShortComic} from './styles/comic/ShortComic';
 import {Props} from './types';
+import {Historia, TOTAL} from './historias/beneficio/Historia';
 
 const FPS = 30;
 
@@ -25,6 +26,7 @@ const defaultProps: Props = {
 
 export const Root: React.FC = () => (
   <>
+  <Composition id="Historia-beneficio" component={Historia} width={1080} height={1920} fps={30} durationInFrames={Math.ceil(TOTAL * 30)} />
   <Composition
     id="Short"
     component={Short}
