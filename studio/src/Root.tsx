@@ -6,6 +6,12 @@ import {ShortPlano} from './styles/plano/ShortPlano';
 import {ShortChat} from './styles/chat/ShortChat';
 import {ShortCrt} from './styles/crt/ShortCrt';
 import {ShortComic} from './styles/comic/ShortComic';
+import {
+  PibbleNegociador,
+  PIBBLE_FPS,
+  PIBBLE_FRAMES,
+  pibbleDefaultProps,
+} from './styles/pibble/PibbleNegociador';
 import {Props} from './types';
 
 const FPS = 30;
@@ -96,6 +102,15 @@ export const Root: React.FC = () => (
     calculateMetadata={({props}) => ({
       durationInFrames: Math.max(30, Math.ceil(props.totalSeconds * FPS)),
     })}
+  />
+  <Composition
+    id="Pibble-negociador"
+    component={PibbleNegociador}
+    width={1080}
+    height={1920}
+    fps={PIBBLE_FPS}
+    durationInFrames={PIBBLE_FRAMES}
+    defaultProps={pibbleDefaultProps}
   />
   </>
 );
