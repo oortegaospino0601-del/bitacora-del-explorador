@@ -198,16 +198,86 @@ def bubbles(seconds=1.4, count=14):
     return normalize(x, -6)
 
 
+def crickets(seconds=1.7):
+    """Grillos para el silencio incómodo."""
+    n = int(seconds * SR)
+    x = np.zeros(n)
+    for offset, hz, period in ((0.05, 4650, 0.46), (0.21, 4300, 0.52)):
+        t0 = offset
+        while t0 < seconds - 0.1:
+            for k in range(3):
+                start = int((t0 + k * 0.032) * SR)
+                length = int(0.018 * SR)
+                tt = np.arange(length) / SR
+                pulse = np.sin(2 * np.pi * hz * tt) * np.sin(np.pi * tt / tt[-1])
+                x[start:start + length] += pulse * (0.8 if hz > 4500 else 0.55)
+            t0 += period
+    x = reverb(x, 0.6, 0.18, 0.35)[:n]
+    return normalize(x, -6)
+
+
+def door_creak(seconds=0.95):
+    """Chirrido de puerta: tren de impulsos con frecuencia que cambia, por resonancias."""
+    n = int(seconds * SR)
+    t = np.arange(n) / SR
+    rate = 45 + 90 * np.sin(np.pi * t / seconds) ** 1.5 + 12 * np.sin(2 * np.pi * 7 * t)
+    phase = np.cumsum(rate) / SR
+    impulses = np.zeros(n)
+    idx = np.where(np.diff(np.floor(phase)) > 0)[0]
+    impulses[idx] = 1.0 + 0.3 * rng.standard_normal(len(idx))
+    ir_t = np.arange(int(0.03 * SR)) / SR
+    ir = (np.sin(2 * np.pi * 720 * ir_t) + 0.6 * np.sin(2 * np.pi * 1480 * ir_t)) * np.exp(-ir_t / 0.006)
+    x = np.convolve(impulses, ir)[:n]
+    x += 0.04 * fft_filter(rng.standard_normal(n), lo=600, hi=3000)
+    env = np.minimum(1, t / 0.05) * np.minimum(1, (seconds - t) / 0.12)
+    x = reverb(x * env, 0.7, 0.2, 0.3)[:n]
+    return normalize(x, -4)
+
+
+def scrub(seconds=2.2, strokes=7):
+    """Esponja frotando: roces de ruido y chirridos cortos."""
+    n = int(seconds * SR)
+    x = np.zeros(n)
+    for k in range(strokes):
+        start = int((0.05 + k * seconds / strokes) * SR)
+        length = int(0.16 * SR)
+        if start + length >= n:
+            break
+        tt = np.arange(length) / SR
+        rub = fft_filter(rng.standard_normal(length), lo=1200, hi=4200) * np.sin(np.pi * tt / tt[-1]) ** 2
+        sq_len = int(0.09 * SR)
+        st = np.arange(sq_len) / SR
+        f = 1250 + 600 * st / st[-1] + 40 * np.sin(2 * np.pi * 28 * st)
+        squeak = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * st / st[-1])
+        x[start:start + length] += rub * 0.8
+        x[start + 10:start + 10 + sq_len] += squeak * (0.35 if k % 2 else 0.5)
+    return normalize(reverb(x, 0.3, 0.08, 0.2)[:n], -5)
+
+
+def chime(seconds=1.3):
+    t = t_axis(seconds)
+    x = np.zeros_like(t)
+    for hz, delay, amp in ((1567.98, 0.0, 1.0), (2093.0, 0.09, 0.8), (3135.96, 0.09, 0.25)):
+        tt = np.clip(t - delay, 0, None)
+        x += amp * np.sin(2 * np.pi * hz * tt) * np.exp(-tt / 0.35) * (t >= delay)
+    return normalize(reverb(x, 0.8, 0.25, 0.3)[: len(t)], -5)
+
+
 def main():
     out = Path(sys.argv[1])
     out.mkdir(parents=True, exist_ok=True)
-    write(out / "sirenas.wav", *siren())
-    write(out / "ambiente.wav", *ambience())
+    write(out / "sirenas.wav", *siren(16.0))
+    write(out / "ambiente.wav", *ambience(16.0))
     write(out / "whoosh.wav", whoosh())
     write(out / "golpe.wav", boom())
     write(out / "dun-dun.wav", dun_dun())
-    write(out / "aplausos.wav", *applause())
-    write(out / "burbujas.wav", bubbles())
+    write(out / "aplausos.wav", *applause(2.6))
+    write(out / "burbujas.wav", bubbles(2.4, 22))
+    write(out / "whoosh-lento.wav", whoosh(0.8))
+    write(out / "grillos.wav", crickets())
+    write(out / "puerta.wav", door_creak())
+    write(out / "frotar.wav", scrub())
+    write(out / "campanita.wav", chime())
     print("ok", sorted(p.name for p in out.glob("*.wav")))
 
 
