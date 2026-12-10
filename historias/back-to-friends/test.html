@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><body style="margin:0"><canvas id="c" width="1080" height="1920"></canvas>
+<script src="src/core.js"></script><script src="src/chars.js"></script>
+<script>
+window.renderFrame = (t) => {
+  const ctx = document.getElementById('c').getContext('2d');
+  const g = ctx.createLinearGradient(0,0,0,1920); g.addColorStop(0,'#3a4a66'); g.addColorStop(1,'#c9a77a'); ctx.fillStyle=g; ctx.fillRect(0,0,1080,1920);
+  drawPerson(ctx, HIM, {x:300,y:1150,s:1.25,t,tr:0.4,L:-1,rim:'#bcd3f0',mouth:{c:0.6,o:0.2},blink:autoBlink(t,1),arms:{L:{x:60,y:-60,front:true},R:{x:180,y:-40,front:true,hand:'hold'}}});
+  drawPerson(ctx, HER, {x:800,y:1150,s:1.2,t,tr:-0.4,L:-1,rim:'#ffe1a8',mouth:{c:0.9,o:0.5},blink:autoBlink(t,2),arms:{L:{x:-170,y:-40,front:true},R:{x:-40,y:-60,front:true}}});
+  drawCup(ctx, 470, 1130, 1, {t, steamA:0.6});
+  drawCup(ctx, 640, 1130, 1, {t, full:0, col:'#e9c9b5', shade:'#c39d88'});
+  drawPerson(ctx, HIM, {x:300,y:1800,s:0.9,t,tr:0,L:1,mouth:{c:-0.4},sad:1,arms:{}});
+  drawPerson(ctx, HER, {x:800,y:1800,s:0.9,t,tr:0,L:1,closed:1,mouth:{c:0.3},arms:{}});
+};
+</script></body></html>

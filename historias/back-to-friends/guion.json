@@ -1,0 +1,21 @@
+{
+  "voice": "ef_dora",
+  "speed": 1.1,
+  "lines": [
+    {"id": "l01", "text": "Para ella fue algo casual. Para él, ya no hubo vuelta atrás.", "hl": ["casual.", "atrás."], "gap": 0.18},
+    {"id": "l02", "text": "Eran mejores amigos: la misma mesa, el mismo café, las mismas risas.", "hl": ["amigos:", "café,"]},
+    {"id": "l03", "text": "Hasta que una noche de invierno ella se recostó en su hombro… y él no se atrevió ni a respirar.", "hl": ["hombro…", "respirar."]},
+    {"id": "l04", "text": "Esa noche cruzaron una línea.", "hl": ["línea."], "gap": 0.32},
+    {"id": "l05", "text": "Al día siguiente, ella lo saludó como si nada… como a un desconocido.", "hl": ["nada…", "desconocido."]},
+    {"id": "l06", "text": "Él escribía, borraba, y volvía a escribir.", "hl": ["borraba,"]},
+    {"id": "l07", "text": "Veía sus historias y no respondía.", "hl": ["historias"]},
+    {"id": "l08", "text": "En la videollamada hablaron de todo… menos de eso.", "hl": ["menos", "eso."]},
+    {"id": "l09", "text": "Él intentó fingir que seguían siendo amigos. Pero ella le pedía que lo soltara, que era algo casual.", "hl": ["fingir", "casual."]},
+    {"id": "l10", "text": "Una noche prendió un live, y hasta los comentarios le dijeron lo mismo: date espacio.", "tts": "Una noche prendió un laiv, y hasta los comentarios le dijeron lo mismo: date espacio.", "hl": ["live,", "espacio."]},
+    {"id": "l11", "text": "Y lo entendió: no se puede volver a ser solo amigos cuando solo uno lo sintió de verdad.", "hl": ["entendió:", "verdad."]},
+    {"id": "l12", "text": "Dejó su café frío junto a la taza vacía de ella, y salió a caminar bajo la lluvia.", "hl": ["frío", "vacía", "lluvia."]},
+    {"id": "l13", "text": "Porque lo casual casi nunca lo es para los dos.", "hl": ["casual", "dos."], "gap": 0.4},
+    {"id": "l14", "text": "Sombr contó que esta canción nació en su momento más oscuro… y que fue lo que lo salvó.", "tts": "Sómber contó que esta canción nació en su momento más oscuro… y que fue lo que lo salvó.", "hl": ["oscuro…", "salvó."]},
+    {"id": "l15", "text": "¿Qué canción cuento después? Entra a mi LIVE y escríbemela en los comentarios.", "tts": "¿Qué canción cuento después? Entra a mi laiv y escríbemela en los comentarios.", "hl": ["después?", "LIVE"]}
+  ]
+}
