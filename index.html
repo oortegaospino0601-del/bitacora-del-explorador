@@ -84,6 +84,11 @@
   input[type=text],input[type=date],input[type=time],select,textarea{
     font:inherit;color:var(--tinta);background:#fff;border:1px solid #C7CCDD;border-radius:var(--radio);padding:11px 12px;width:100%;min-height:46px}
   textarea{min-height:110px;resize:vertical}
+  .dictar{display:inline-flex;align-items:center;gap:8px;margin-top:8px;background:#fff;color:var(--cim-azul);border:1.5px solid var(--cim-azul);border-radius:var(--radio);font:inherit;font-weight:700;font-size:15px;padding:9px 14px;cursor:pointer}
+  .dictar svg{width:18px;height:18px}
+  .dictar.on{background:#C62828;border-color:#C62828;color:#fff;animation:pulso 1.2s infinite}
+  @keyframes pulso{50%{opacity:.75}}
+  .dictar-msg{font-size:13px;color:var(--tinta-2);margin-left:8px}
   input:focus,select:focus,textarea:focus,.chips:focus-within{outline:none;border-color:var(--cim-azul);box-shadow:0 0 0 3px rgba(32,49,141,.15)}
   .invalid input,.invalid select,.invalid textarea,.invalid .chips{border-color:var(--error)}
   .err{display:none;color:var(--error);font-size:13px}
@@ -203,7 +208,6 @@
   <div class="wrap">
     <p class="eyebrow">Personal operativo CIM · Planta Argos</p>
     <h1>Bitácora diaria de labores</h1>
-    <p class="lead">Línea Seca y Línea Húmeda. Registra la actividad del turno, el personal que la ejecutó y el interventor de Argos que la acompañó.</p>
     <div class="hero-stats">
       <div class="stat"><b id="st-hoy">0</b><span>Registros hoy</span></div>
       <div class="stat"><b id="st-pers">0</b><span>Personas hoy</span></div>
@@ -226,7 +230,7 @@
         <div class="block-head">
           <span class="num"><i>01</i></span>
           <h3>Datos del turno</h3>
-          <p>Cuándo y dónde se hizo el trabajo.</p>
+          <p>Cuándo y en qué equipo se hizo el trabajo.</p>
         </div>
         <div class="fields">
           <div class="f s3" data-req>
@@ -234,23 +238,15 @@
             <input type="date" id="fecha" name="fecha">
             <span class="err">Indica la fecha de la actividad.</span>
           </div>
-          <div class="f s3" data-req="linea">
-            <span class="lbl" id="lbl-linea">Línea<span class="req">*</span></span>
-            <div class="seg" role="radiogroup" aria-labelledby="lbl-linea">
-              <input type="radio" name="linea" id="l-seca" value="Línea Seca"><label for="l-seca">Línea Seca</label>
-              <input type="radio" name="linea" id="l-hum" value="Línea Húmeda"><label for="l-hum">Línea Húmeda</label>
-              <input type="radio" name="linea" id="l-otra" value="Otra"><label for="l-otra">Otra</label>
-            </div>
-            <span class="err">Selecciona la línea.</span>
-          </div>
           <div class="f" data-req="horario">
             <span class="lbl" id="lbl-hor">Horario de trabajo (hora inicio – hora fin)<span class="req">*</span></span>
             <div class="seg" role="radiogroup" aria-labelledby="lbl-hor">
-              <input type="radio" name="horario" id="h1" value="06:00 a 18:00"><label for="h1">06:00 a 18:00</label>
-              <input type="radio" name="horario" id="h2" value="06:00 a 16:00"><label for="h2">06:00 a 16:00</label>
-              <input type="radio" name="horario" id="h3" value="06:00 a 17:00"><label for="h3">06:00 a 17:00</label>
-              <input type="radio" name="horario" id="h4" value="06:00 a 15:00"><label for="h4">06:00 a 15:00</label>
-              <input type="radio" name="horario" id="h5" value="18:00 a 06:00"><label for="h5">18:00 a 06:00</label>
+              <input type="radio" name="horario" id="h1" value="06:30 a 16:00"><label for="h1">06:30 a 16:00</label>
+              <input type="radio" name="horario" id="h2" value="06:30 a 15:00"><label for="h2">06:30 a 15:00</label>
+              <input type="radio" name="horario" id="h3" value="06:30 a 17:00"><label for="h3">06:30 a 17:00</label>
+              <input type="radio" name="horario" id="h4" value="06:30 a 18:00"><label for="h4">06:30 a 18:00</label>
+              <input type="radio" name="horario" id="h5" value="06:00 a 18:00"><label for="h5">06:00 a 18:00</label>
+              <input type="radio" name="horario" id="h6" value="18:00 a 06:00"><label for="h6">18:00 a 06:00</label>
               <input type="radio" name="horario" id="h-otro" value="otro"><label for="h-otro">Otro</label>
             </div>
             <div class="otro-hor" id="otro-hor" hidden>
@@ -284,6 +280,7 @@
           <div class="f" data-req>
             <label for="actividad">Actividad desarrollada<span class="req">*</span></label>
             <textarea id="actividad" name="actividad" placeholder="Ej. Cambio de eje del ventilador principal MC7, desmonte de guardas e inspección de rodamientos."></textarea>
+            <div><button type="button" class="dictar" data-target="actividad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5"/></svg><span>Dictar por voz</span></button><span class="dictar-msg"></span></div>
             <span class="err">Describe la actividad.</span>
           </div>
         </div>
@@ -318,6 +315,7 @@
           <div class="f">
             <label for="obs">Observaciones</label>
             <textarea id="obs" name="obs" placeholder="Pendientes, materiales, novedades del personal, transporte…" style="min-height:80px"></textarea>
+            <div><button type="button" class="dictar" data-target="obs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5"/></svg><span>Dictar por voz</span></button><span class="dictar-msg"></span></div>
           </div>
         </div>
       </div>
@@ -381,7 +379,7 @@ const CONFIG = { endpoint: "https://script.google.com/macros/s/AKfycbwiW0LS0qNBM
 
 const ROLES = [
   {key:"sup", code:"SUP", name:"Supervisor", single:true, req:true,
-   list:["Elkin Jimenez","Joel Quintero","Alexander Diaz","Luis Meza","Edilberto Merlano","Antonio Mancilla"]},
+   list:["Elkin Jiménez","Antonio Mancilla","Luis Rincón"]},
   {key:"mec", code:"MEC", name:"Mecánicos",
    list:["ANDY PUELLO","BERNARDO ZABALA","CARLOS LOPEZ","EMERSON PEREZ","FABIAN CERVANTES","JANCY RICO","LUIS DEVOZ","LUIS MORELO","MARLON GALVIS"]},
   {key:"sol", code:"SOL", name:"Soldadores",
@@ -407,7 +405,18 @@ let server = store.get("registros", []);     // copia de lo que hay en la hoja (
 let pending = store.get("pendientes", []);   // registros guardados aquí que aún no llegan a la hoja
 let lastSync = store.get("sincronizado", null);
 let records = [];
-function merge(){ const ids = new Set(server.map(r => r.id)); pending = pending.filter(r => !ids.has(r.id)); records = [...pending.map(r => ({...r, _pend:true})), ...server]; }
+/* fecha en formato aaaa-mm-dd, venga como venga de la hoja */
+function normFecha(v){
+  const s = String(v || "").trim();
+  if(/^\d{4}-\d{2}-\d{2}$/.test(s)) return s;
+  let m = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+  if(m) return `${m[3]}-${m[2].padStart(2,"0")}-${m[1].padStart(2,"0")}`;
+  const d = new Date(s);
+  return isNaN(d) ? s : diaLocal(d);
+}
+function diaLocal(d){ d = new Date(d); if(isNaN(d)) return ""; return new Date(d - d.getTimezoneOffset()*6e4).toISOString().slice(0,10); }
+const normNombre = n => String(n).normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim().toUpperCase();
+function merge(){ const ids = new Set(server.map(r => r.id)); pending = pending.filter(r => !ids.has(r.id)); records = [...pending.map(r => ({...r, _pend:true})), ...server].map(r => ({...r, fecha: normFecha(r.fecha)})); }
 merge();
 
 async function api(body){
@@ -550,7 +559,7 @@ form.addEventListener("submit", async e => {
   const rec = {
     id: Date.now().toString(36) + Math.random().toString(36).slice(2,6),
     creado: new Date().toISOString(),
-    fecha: d.get("fecha"), linea: d.get("linea"), horario: horarioValue(),
+    fecha: d.get("fecha"), linea: "", horario: horarioValue(),
     area: d.get("area").trim(), actividad: d.get("actividad").trim(),
     personal: Object.fromEntries(ROLES.map(r => [r.key, selected(r.key)])),
     interventor: d.get("interventor").trim(), obs: d.get("obs").trim(),
@@ -607,7 +616,7 @@ function render(){
   const list = filtered();
   $("#tbody").innerHTML = list.map(r => `<tr>
       <td style="white-space:nowrap">${fmtDate(r.fecha)}${r._pend ? `<div><span class="tag pend">Pendiente de envío</span></div>` : ""}</td>
-      <td><span class="tag ${r.linea === "Línea Húmeda" ? "humeda" : ""}">${esc(r.linea)}</span><div>${esc(r.area)}</div></td>
+      <td><div>${esc(r.area)}</div></td>
       <td style="min-width:240px">${esc(r.actividad)}
         <div class="muted">${esc(ROLES.flatMap(x => r.personal[x.key]).join(" · "))}</div>${r.obs ? `<div class="muted"><b>Obs:</b> ${esc(r.obs)}</div>` : ""}</td>
       ${ROLES.map(x => `<td class="num">${r.personal[x.key].length || ""}</td>`).join("")}
@@ -618,9 +627,11 @@ function render(){
     </tr>`).join("");
   $("#empty").style.display = list.length ? "none" : "block";
   $("#rec-count").textContent = `${list.length} ${list.length === 1 ? "registro" : "registros"}`;
-  const hoy = records.filter(r => r.fecha === today());
+  // "Hoy" = lo que se trabajó hoy o lo que se registró hoy (aunque sea de otro día)
+  const dHoy = today();
+  const hoy = records.filter(r => r.fecha === dHoy || diaLocal(r.creado) === dHoy);
   $("#st-hoy").textContent = hoy.length;
-  $("#st-pers").textContent = new Set(hoy.flatMap(r => ROLES.flatMap(x => r.personal[x.key]))).size;
+  $("#st-pers").textContent = new Set(hoy.flatMap(r => ROLES.flatMap(x => (r.personal[x.key] || []).map(normNombre))).filter(Boolean)).size;
   $("#st-total").textContent = records.length;
   setStatus();
 }
@@ -647,7 +658,7 @@ $("#buscar").addEventListener("input", render);
 /* ---------- Excel (mismas columnas de la bitácora) ---------- */
 function toRow(r){
   return {
-    "FECHA": fmtDate(r.fecha), "LÍNEA": r.linea, "EQUIPO": r.area, "ACTIVIDAD": r.actividad,
+    "FECHA": fmtDate(r.fecha), "EQUIPO": r.area, "ACTIVIDAD": r.actividad,
     "SUP": r.personal.sup.length, "MEC": r.personal.mec.length,
     "SOL": r.personal.sol.length, "AUX": r.personal.aux.length, "CONTEO": total(r),
     "HORARIO": horario(r), "SUPERVISOR": r.personal.sup.join(" - "),
@@ -688,6 +699,40 @@ document.addEventListener("visibilitychange", () => { if(!document.hidden) sync(
 setInterval(() => { if(!document.hidden) sync(); }, 60000);
 render();
 sync();
+
+/* ---------- dictado por voz ---------- */
+(function(){
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const botones = document.querySelectorAll(".dictar");
+  if(!SR){ botones.forEach(b => b.hidden = true); return; }
+  let rec = null, activo = null;
+  function parar(){ if(rec){ rec.stop(); } }
+  botones.forEach(b => b.addEventListener("click", () => {
+    if(activo === b){ parar(); return; }
+    parar();
+    const ta = document.getElementById(b.dataset.target);
+    const msg = b.nextElementSibling;
+    const base = ta.value.trim();
+    const r = new SR(); rec = r; r.lang = "es-CO"; r.continuous = true; r.interimResults = true;
+    let final = "";
+    r.onresult = e => {
+      let parcial = "";
+      for(let i = e.resultIndex; i < e.results.length; i++){
+        const t = e.results[i][0].transcript;
+        if(e.results[i].isFinal) final += t + " "; else parcial += t;
+      }
+      let texto = (final + parcial).trim();
+      if(texto) texto = texto.charAt(0).toUpperCase() + texto.slice(1);
+      ta.value = (base ? base + " " : "") + texto;
+      ta.dispatchEvent(new Event("input", {bubbles:true}));
+    };
+    r.onerror = e => { msg.textContent = e.error === "not-allowed" ? "Permite el micrófono para dictar." : "No se pudo escuchar. Intenta de nuevo."; };
+    r.onend = () => { b.classList.remove("on"); b.querySelector("span").textContent = "Dictar por voz"; if(activo === b){ activo = null; } if(!msg.textContent.startsWith("Permite") && !msg.textContent.startsWith("No se")) msg.textContent = ""; if(rec === r) rec = null; };
+    activo = b; msg.textContent = "Escuchando… habla y pulsa de nuevo para terminar.";
+    b.classList.add("on"); b.querySelector("span").textContent = "Detener";
+    try { r.start(); } catch(err){ msg.textContent = "No se pudo iniciar el micrófono."; }
+  }));
+})();
 </script>
 </body>
 </html>
